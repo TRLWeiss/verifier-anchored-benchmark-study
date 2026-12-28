@@ -1,0 +1,21 @@
+{
+  "model": "LearnedArmClassifier",
+  "code_sha256": "252c3b067ac1d75d486c7acff670e3c71a09a299f7388df9c82d4b34d5757eee",
+  "starts": 18,
+  "seed": 810,
+  "main": "pooled predictive_accuracy using probability argmax",
+  "secondary": [
+    "mean fold accuracy",
+    "pooled binary AUC",
+    "hit changes against run 520653"
+  ],
+  "fixed_before_official_evaluation": "2026-12-26T16:02:57.114692+00:00",
+  "train_pilot": "Training portion of fold 0. Training objective and analytical gradient check only. Baseline runs and full feature statistics have already been seen.",
+  "diagnostic_random_cv_seeds": [
+    713,
+    1776,
+    3197,
+    8131,
+    9773
+  ]
+}

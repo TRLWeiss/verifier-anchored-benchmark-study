@@ -1,0 +1,110 @@
+{
+  "verified_date": "2026-12-27",
+  "timezone": "UTC+8",
+  "framework": "verifier-anchored AI-assisted algorithm discovery",
+  "authors": [
+    {
+      "name": "罗雨果 (Yuguo Luo)",
+      "order": 1,
+      "role": "First Author"
+    },
+    {
+      "name": "沈阳 (Yang Shen)",
+      "order": 2,
+      "affiliation": "Tsinghua University",
+      "role": "Second Author"
+    }
+  ],
+  "platforms": {
+    "openml": {
+      "account": "Yuguo Luo (#60169)",
+      "profile_url": "https://www.openml.org/u/60169",
+      "status": "16/16 scored, all rank 1 (0 ties)",
+      "featured_tasks": {
+        "3672": {
+          "dataset": "kin8nm",
+          "prior": 0.893311,
+          "official": 0.9324951171875,
+          "rank": "1/560",
+          "run_id": 10596291,
+          "rank_basis": "Author calculation using public OpenML scores"
+        },
+        "4377": {
+          "dataset": "kin8nm_10x10",
+          "prior": 0.889478,
+          "official": 0.9303955078125,
+          "rank": "1/235",
+          "run_id": 10596293,
+          "rank_basis": "Author calculation using public OpenML scores"
+        },
+        "3711": {
+          "dataset": "elevators",
+          "prior": 0.904633,
+          "official": 0.9076450388577625,
+          "rank": "1/979",
+          "run_id": 10596292,
+          "rank_basis": "Author calculation using public OpenML scores"
+        }
+      },
+      "many_runs_count": 7,
+      "few_runs_count": 9
+    },
+    "minmax_arena": {
+      "public_name": "guo (#466)",
+      "profile_url": "https://minmaxarena.com/en/players/466",
+      "problem_url": "https://minmaxarena.com/en/problems/l2-star-discrepancy",
+      "status": "3 site #1 records on P59 (world #1 count: 0)",
+      "instances": [
+        {
+          "id": "p59-d8-n32-v1",
+          "prior": "0.006276865033",
+          "ours": "0.006274819852",
+          "rel_change": "-0.0326%"
+        },
+        {
+          "id": "p59-d4-n32-v1",
+          "prior": "0.014743512559",
+          "ours": "0.014741895220",
+          "rel_change": "-0.0110%"
+        },
+        {
+          "id": "p59-d8-n24-v1",
+          "prior": "0.007152057847",
+          "ours": "0.007151730991",
+          "rel_change": "-0.0046%"
+        }
+      ]
+    },
+    "shape_packing": {
+      "public_name": "guo",
+      "home_url": "https://targed.github.io/shape-packing/",
+      "status": "217 single-instance records verified via dual engine (8 surpassing prior AI agent swarm solutions)",
+      "breakdown_by_origin": {
+        "ai_agent_swarm": 8,
+        "grid_py_baseline": 167,
+        "grid_or_reptile": 18,
+        "unspecified": 24
+      },
+      "representative_instance": {
+        "id": "94_L_in_L",
+        "prior_s": 11.045640116845702,
+        "ours_s": 10.0000000002,
+        "reduction": "-9.47%",
+        "url": "https://targed.github.io/shape-packing/problem?id=94_L_in_L"
+      }
+    },
+    "alps_bench": {
+      "account": "guo2026 (display name: guo)",
+      "submission_id": 1169501,
+      "leaderboard_url": "https://www.codabench.org/competitions/18592/#/results-tab",
+      "api_url": "https://www.codabench.org/api/leaderboards/20763/?format=json",
+      "status": "rank 1/2 on public test leaderboard",
+      "scores": {
+        "agg": 0.744,
+        "cs": 0.986,
+        "re": 0.501,
+        "baseline_cando_agg": 0.624
+      }
+    }
+  }
+}

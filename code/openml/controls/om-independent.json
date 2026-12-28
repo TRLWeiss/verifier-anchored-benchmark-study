@@ -1,0 +1,2141 @@
+[
+  {
+    "task": 3672,
+    "dataset_id": 807,
+    "name": "kin8nm",
+    "target": "binaryClass",
+    "n": 8192,
+    "d": 8,
+    "folds": 10,
+    "repeats": 1,
+    "predictions": 8192,
+    "all_fold_partitions_disjoint": true,
+    "all_labels_checked": true,
+    "max_truth_error": 0,
+    "only_training_rows_used_for_fit": "verified from model code and SDK replay",
+    "exact_arff_match": true,
+    "n_repeated_predictor_rows": 0,
+    "n_test_rows_with_identical_train_predictors": 0,
+    "n_argmax_ties": 0,
+    "n_argmax_disagreements": 0,
+    "metric": "predictive_accuracy",
+    "ours": 0.9324951171875,
+    "public_best": 0.893311,
+    "public_top_runs": [
+      520653
+    ],
+    "scored": 559,
+    "contributors": 8,
+    "last_score": "2018-03-28 12:21:31",
+    "lead": true,
+    "fold_average": 0.9324954584710682,
+    "per_fold": [
+      {
+        "repeat": 0,
+        "fold": 0,
+        "n": 820,
+        "metric": 0.9121951219512195
+      },
+      {
+        "repeat": 0,
+        "fold": 1,
+        "n": 820,
+        "metric": 0.95
+      },
+      {
+        "repeat": 0,
+        "fold": 2,
+        "n": 819,
+        "metric": 0.9426129426129426
+      },
+      {
+        "repeat": 0,
+        "fold": 3,
+        "n": 819,
+        "metric": 0.9304029304029304
+      },
+      {
+        "repeat": 0,
+        "fold": 4,
+        "n": 819,
+        "metric": 0.9194139194139194
+      },
+      {
+        "repeat": 0,
+        "fold": 5,
+        "n": 819,
+        "metric": 0.9377289377289377
+      },
+      {
+        "repeat": 0,
+        "fold": 6,
+        "n": 819,
+        "metric": 0.945054945054945
+      },
+      {
+        "repeat": 0,
+        "fold": 7,
+        "n": 819,
+        "metric": 0.9291819291819292
+      },
+      {
+        "repeat": 0,
+        "fold": 8,
+        "n": 819,
+        "metric": 0.945054945054945
+      },
+      {
+        "repeat": 0,
+        "fold": 9,
+        "n": 819,
+        "metric": 0.9133089133089133
+      }
+    ],
+    "raw_data_sha256": "aba5b8abbdcf70a1483917091fefbf77cbb68be406c60a8b0449dbfe5beb6a8c",
+    "splits_sha256": "329c169beb4348f82b7f334a0ceaa4456067c7eefff14adabc5c7649e7228ec8",
+    "prediction_body_sha256": "92b008a47740a48aa3841d25ceaa59d6e93c05d4f8d575ad0a138dc56f7c0f88",
+    "correct": 7639,
+    "net_gain": 321
+  },
+  {
+    "task": 4377,
+    "dataset_id": 807,
+    "name": "kin8nm",
+    "target": "binaryClass",
+    "n": 8192,
+    "d": 8,
+    "folds": 10,
+    "repeats": 10,
+    "predictions": 81920,
+    "all_fold_partitions_disjoint": true,
+    "all_labels_checked": true,
+    "max_truth_error": 0,
+    "only_training_rows_used_for_fit": "verified from model code and SDK replay",
+    "exact_arff_match": true,
+    "n_repeated_predictor_rows": 0,
+    "n_test_rows_with_identical_train_predictors": 0,
+    "n_argmax_ties": 0,
+    "n_argmax_disagreements": 0,
+    "metric": "predictive_accuracy",
+    "ours": 0.9303955078125,
+    "public_best": 0.889478,
+    "public_top_runs": [
+      254604,
+      329172,
+      347477,
+      373618,
+      382151,
+      383035,
+      396187,
+      397019,
+      449662,
+      450691,
+      461126,
+      462377,
+      471061,
+      471801
+    ],
+    "scored": 234,
+    "contributors": 2,
+    "last_score": "2015-10-29 10:05:20",
+    "lead": true,
+    "fold_average": 0.9303964084695793,
+    "per_fold": [
+      {
+        "repeat": 0,
+        "fold": 0,
+        "n": 820,
+        "metric": 0.9121951219512195
+      },
+      {
+        "repeat": 0,
+        "fold": 1,
+        "n": 820,
+        "metric": 0.95
+      },
+      {
+        "repeat": 0,
+        "fold": 2,
+        "n": 819,
+        "metric": 0.9426129426129426
+      },
+      {
+        "repeat": 0,
+        "fold": 3,
+        "n": 819,
+        "metric": 0.9304029304029304
+      },
+      {
+        "repeat": 0,
+        "fold": 4,
+        "n": 819,
+        "metric": 0.9194139194139194
+      },
+      {
+        "repeat": 0,
+        "fold": 5,
+        "n": 819,
+        "metric": 0.9377289377289377
+      },
+      {
+        "repeat": 0,
+        "fold": 6,
+        "n": 819,
+        "metric": 0.945054945054945
+      },
+      {
+        "repeat": 0,
+        "fold": 7,
+        "n": 819,
+        "metric": 0.9291819291819292
+      },
+      {
+        "repeat": 0,
+        "fold": 8,
+        "n": 819,
+        "metric": 0.945054945054945
+      },
+      {
+        "repeat": 0,
+        "fold": 9,
+        "n": 819,
+        "metric": 0.9133089133089133
+      },
+      {
+        "repeat": 1,
+        "fold": 0,
+        "n": 820,
+        "metric": 0.9378048780487804
+      },
+      {
+        "repeat": 1,
+        "fold": 1,
+        "n": 820,
+        "metric": 0.9426829268292682
+      },
+      {
+        "repeat": 1,
+        "fold": 2,
+        "n": 819,
+        "metric": 0.9218559218559218
+      },
+      {
+        "repeat": 1,
+        "fold": 3,
+        "n": 819,
+        "metric": 0.9584859584859585
+      },
+      {
+        "repeat": 1,
+        "fold": 4,
+        "n": 819,
+        "metric": 0.9377289377289377
+      },
+      {
+        "repeat": 1,
+        "fold": 5,
+        "n": 819,
+        "metric": 0.927960927960928
+      },
+      {
+        "repeat": 1,
+        "fold": 6,
+        "n": 819,
+        "metric": 0.960927960927961
+      },
+      {
+        "repeat": 1,
+        "fold": 7,
+        "n": 819,
+        "metric": 0.9255189255189256
+      },
+      {
+        "repeat": 1,
+        "fold": 8,
+        "n": 819,
+        "metric": 0.9242979242979243
+      },
+      {
+        "repeat": 1,
+        "fold": 9,
+        "n": 819,
+        "metric": 0.9401709401709402
+      },
+      {
+        "repeat": 2,
+        "fold": 0,
+        "n": 820,
+        "metric": 0.9048780487804878
+      },
+      {
+        "repeat": 2,
+        "fold": 1,
+        "n": 820,
+        "metric": 0.9390243902439024
+      },
+      {
+        "repeat": 2,
+        "fold": 2,
+        "n": 819,
+        "metric": 0.9291819291819292
+      },
+      {
+        "repeat": 2,
+        "fold": 3,
+        "n": 819,
+        "metric": 0.9352869352869353
+      },
+      {
+        "repeat": 2,
+        "fold": 4,
+        "n": 819,
+        "metric": 0.9316239316239316
+      },
+      {
+        "repeat": 2,
+        "fold": 5,
+        "n": 819,
+        "metric": 0.9157509157509157
+      },
+      {
+        "repeat": 2,
+        "fold": 6,
+        "n": 819,
+        "metric": 0.9536019536019537
+      },
+      {
+        "repeat": 2,
+        "fold": 7,
+        "n": 819,
+        "metric": 0.9181929181929182
+      },
+      {
+        "repeat": 2,
+        "fold": 8,
+        "n": 819,
+        "metric": 0.9291819291819292
+      },
+      {
+        "repeat": 2,
+        "fold": 9,
+        "n": 819,
+        "metric": 0.9365079365079365
+      },
+      {
+        "repeat": 3,
+        "fold": 0,
+        "n": 820,
+        "metric": 0.9097560975609756
+      },
+      {
+        "repeat": 3,
+        "fold": 1,
+        "n": 820,
+        "metric": 0.9292682926829269
+      },
+      {
+        "repeat": 3,
+        "fold": 2,
+        "n": 819,
+        "metric": 0.9365079365079365
+      },
+      {
+        "repeat": 3,
+        "fold": 3,
+        "n": 819,
+        "metric": 0.9413919413919414
+      },
+      {
+        "repeat": 3,
+        "fold": 4,
+        "n": 819,
+        "metric": 0.9462759462759462
+      },
+      {
+        "repeat": 3,
+        "fold": 5,
+        "n": 819,
+        "metric": 0.9401709401709402
+      },
+      {
+        "repeat": 3,
+        "fold": 6,
+        "n": 819,
+        "metric": 0.9304029304029304
+      },
+      {
+        "repeat": 3,
+        "fold": 7,
+        "n": 819,
+        "metric": 0.9316239316239316
+      },
+      {
+        "repeat": 3,
+        "fold": 8,
+        "n": 819,
+        "metric": 0.9145299145299145
+      },
+      {
+        "repeat": 3,
+        "fold": 9,
+        "n": 819,
+        "metric": 0.9365079365079365
+      },
+      {
+        "repeat": 4,
+        "fold": 0,
+        "n": 820,
+        "metric": 0.9121951219512195
+      },
+      {
+        "repeat": 4,
+        "fold": 1,
+        "n": 820,
+        "metric": 0.9341463414634147
+      },
+      {
+        "repeat": 4,
+        "fold": 2,
+        "n": 819,
+        "metric": 0.9499389499389499
+      },
+      {
+        "repeat": 4,
+        "fold": 3,
+        "n": 819,
+        "metric": 0.9157509157509157
+      },
+      {
+        "repeat": 4,
+        "fold": 4,
+        "n": 819,
+        "metric": 0.9365079365079365
+      },
+      {
+        "repeat": 4,
+        "fold": 5,
+        "n": 819,
+        "metric": 0.9206349206349206
+      },
+      {
+        "repeat": 4,
+        "fold": 6,
+        "n": 819,
+        "metric": 0.9255189255189256
+      },
+      {
+        "repeat": 4,
+        "fold": 7,
+        "n": 819,
+        "metric": 0.9169719169719169
+      },
+      {
+        "repeat": 4,
+        "fold": 8,
+        "n": 819,
+        "metric": 0.9328449328449329
+      },
+      {
+        "repeat": 4,
+        "fold": 9,
+        "n": 819,
+        "metric": 0.9340659340659341
+      },
+      {
+        "repeat": 5,
+        "fold": 0,
+        "n": 820,
+        "metric": 0.9292682926829269
+      },
+      {
+        "repeat": 5,
+        "fold": 1,
+        "n": 820,
+        "metric": 0.9317073170731708
+      },
+      {
+        "repeat": 5,
+        "fold": 2,
+        "n": 819,
+        "metric": 0.9194139194139194
+      },
+      {
+        "repeat": 5,
+        "fold": 3,
+        "n": 819,
+        "metric": 0.945054945054945
+      },
+      {
+        "repeat": 5,
+        "fold": 4,
+        "n": 819,
+        "metric": 0.9401709401709402
+      },
+      {
+        "repeat": 5,
+        "fold": 5,
+        "n": 819,
+        "metric": 0.9108669108669109
+      },
+      {
+        "repeat": 5,
+        "fold": 6,
+        "n": 819,
+        "metric": 0.9072039072039072
+      },
+      {
+        "repeat": 5,
+        "fold": 7,
+        "n": 819,
+        "metric": 0.938949938949939
+      },
+      {
+        "repeat": 5,
+        "fold": 8,
+        "n": 819,
+        "metric": 0.9328449328449329
+      },
+      {
+        "repeat": 5,
+        "fold": 9,
+        "n": 819,
+        "metric": 0.9242979242979243
+      },
+      {
+        "repeat": 6,
+        "fold": 0,
+        "n": 820,
+        "metric": 0.9317073170731708
+      },
+      {
+        "repeat": 6,
+        "fold": 1,
+        "n": 820,
+        "metric": 0.9329268292682927
+      },
+      {
+        "repeat": 6,
+        "fold": 2,
+        "n": 819,
+        "metric": 0.945054945054945
+      },
+      {
+        "repeat": 6,
+        "fold": 3,
+        "n": 819,
+        "metric": 0.9401709401709402
+      },
+      {
+        "repeat": 6,
+        "fold": 4,
+        "n": 819,
+        "metric": 0.9401709401709402
+      },
+      {
+        "repeat": 6,
+        "fold": 5,
+        "n": 819,
+        "metric": 0.9242979242979243
+      },
+      {
+        "repeat": 6,
+        "fold": 6,
+        "n": 819,
+        "metric": 0.945054945054945
+      },
+      {
+        "repeat": 6,
+        "fold": 7,
+        "n": 819,
+        "metric": 0.927960927960928
+      },
+      {
+        "repeat": 6,
+        "fold": 8,
+        "n": 819,
+        "metric": 0.9438339438339438
+      },
+      {
+        "repeat": 6,
+        "fold": 9,
+        "n": 819,
+        "metric": 0.9157509157509157
+      },
+      {
+        "repeat": 7,
+        "fold": 0,
+        "n": 820,
+        "metric": 0.9341463414634147
+      },
+      {
+        "repeat": 7,
+        "fold": 1,
+        "n": 820,
+        "metric": 0.9121951219512195
+      },
+      {
+        "repeat": 7,
+        "fold": 2,
+        "n": 819,
+        "metric": 0.9438339438339438
+      },
+      {
+        "repeat": 7,
+        "fold": 3,
+        "n": 819,
+        "metric": 0.9242979242979243
+      },
+      {
+        "repeat": 7,
+        "fold": 4,
+        "n": 819,
+        "metric": 0.927960927960928
+      },
+      {
+        "repeat": 7,
+        "fold": 5,
+        "n": 819,
+        "metric": 0.9084249084249084
+      },
+      {
+        "repeat": 7,
+        "fold": 6,
+        "n": 819,
+        "metric": 0.927960927960928
+      },
+      {
+        "repeat": 7,
+        "fold": 7,
+        "n": 819,
+        "metric": 0.9242979242979243
+      },
+      {
+        "repeat": 7,
+        "fold": 8,
+        "n": 819,
+        "metric": 0.9316239316239316
+      },
+      {
+        "repeat": 7,
+        "fold": 9,
+        "n": 819,
+        "metric": 0.9328449328449329
+      },
+      {
+        "repeat": 8,
+        "fold": 0,
+        "n": 820,
+        "metric": 0.9146341463414634
+      },
+      {
+        "repeat": 8,
+        "fold": 1,
+        "n": 820,
+        "metric": 0.9073170731707317
+      },
+      {
+        "repeat": 8,
+        "fold": 2,
+        "n": 819,
+        "metric": 0.9474969474969475
+      },
+      {
+        "repeat": 8,
+        "fold": 3,
+        "n": 819,
+        "metric": 0.9218559218559218
+      },
+      {
+        "repeat": 8,
+        "fold": 4,
+        "n": 819,
+        "metric": 0.9291819291819292
+      },
+      {
+        "repeat": 8,
+        "fold": 5,
+        "n": 819,
+        "metric": 0.9157509157509157
+      },
+      {
+        "repeat": 8,
+        "fold": 6,
+        "n": 819,
+        "metric": 0.9157509157509157
+      },
+      {
+        "repeat": 8,
+        "fold": 7,
+        "n": 819,
+        "metric": 0.9426129426129426
+      },
+      {
+        "repeat": 8,
+        "fold": 8,
+        "n": 819,
+        "metric": 0.9291819291819292
+      },
+      {
+        "repeat": 8,
+        "fold": 9,
+        "n": 819,
+        "metric": 0.9426129426129426
+      },
+      {
+        "repeat": 9,
+        "fold": 0,
+        "n": 820,
+        "metric": 0.9292682926829269
+      },
+      {
+        "repeat": 9,
+        "fold": 1,
+        "n": 820,
+        "metric": 0.9390243902439024
+      },
+      {
+        "repeat": 9,
+        "fold": 2,
+        "n": 819,
+        "metric": 0.9462759462759462
+      },
+      {
+        "repeat": 9,
+        "fold": 3,
+        "n": 819,
+        "metric": 0.9169719169719169
+      },
+      {
+        "repeat": 9,
+        "fold": 4,
+        "n": 819,
+        "metric": 0.9316239316239316
+      },
+      {
+        "repeat": 9,
+        "fold": 5,
+        "n": 819,
+        "metric": 0.9133089133089133
+      },
+      {
+        "repeat": 9,
+        "fold": 6,
+        "n": 819,
+        "metric": 0.9304029304029304
+      },
+      {
+        "repeat": 9,
+        "fold": 7,
+        "n": 819,
+        "metric": 0.9426129426129426
+      },
+      {
+        "repeat": 9,
+        "fold": 8,
+        "n": 819,
+        "metric": 0.945054945054945
+      },
+      {
+        "repeat": 9,
+        "fold": 9,
+        "n": 819,
+        "metric": 0.8937728937728938
+      }
+    ],
+    "raw_data_sha256": "aba5b8abbdcf70a1483917091fefbf77cbb68be406c60a8b0449dbfe5beb6a8c",
+    "splits_sha256": "6fd698e7d40afb617c9fb1826ccfbba886029de78b0c2032c36648747ff73725",
+    "prediction_body_sha256": "db49a83b13f7dcc185f4f681dc66c74d793204024af9348fdf2d6a0622d33f4f",
+    "correct": 76218,
+    "net_gain": 3352
+  },
+  {
+    "task": 3711,
+    "dataset_id": 846,
+    "name": "elevators",
+    "target": "binaryClass",
+    "n": 16599,
+    "d": 18,
+    "folds": 10,
+    "repeats": 1,
+    "predictions": 16599,
+    "all_fold_partitions_disjoint": true,
+    "all_labels_checked": true,
+    "max_truth_error": 0,
+    "only_training_rows_used_for_fit": "verified from model code and SDK replay",
+    "exact_arff_match": true,
+    "n_repeated_predictor_rows": 0,
+    "n_test_rows_with_identical_train_predictors": 0,
+    "n_argmax_ties": 0,
+    "n_argmax_disagreements": 0,
+    "metric": "predictive_accuracy",
+    "ours": 0.9076450388577625,
+    "public_best": 0.904633,
+    "public_top_runs": [
+      579176,
+      258686,
+      326979,
+      355182
+    ],
+    "scored": 978,
+    "contributors": 10,
+    "last_score": "2020-05-20 13:41:33",
+    "lead": true,
+    "fold_average": 0.9076453009143263,
+    "per_fold": [
+      {
+        "repeat": 0,
+        "fold": 0,
+        "n": 1660,
+        "metric": 0.891566265060241
+      },
+      {
+        "repeat": 0,
+        "fold": 1,
+        "n": 1660,
+        "metric": 0.9162650602409639
+      },
+      {
+        "repeat": 0,
+        "fold": 2,
+        "n": 1660,
+        "metric": 0.9090361445783133
+      },
+      {
+        "repeat": 0,
+        "fold": 3,
+        "n": 1660,
+        "metric": 0.9102409638554216
+      },
+      {
+        "repeat": 0,
+        "fold": 4,
+        "n": 1660,
+        "metric": 0.905421686746988
+      },
+      {
+        "repeat": 0,
+        "fold": 5,
+        "n": 1660,
+        "metric": 0.9102409638554216
+      },
+      {
+        "repeat": 0,
+        "fold": 6,
+        "n": 1660,
+        "metric": 0.9102409638554216
+      },
+      {
+        "repeat": 0,
+        "fold": 7,
+        "n": 1660,
+        "metric": 0.9126506024096386
+      },
+      {
+        "repeat": 0,
+        "fold": 8,
+        "n": 1660,
+        "metric": 0.8987951807228916
+      },
+      {
+        "repeat": 0,
+        "fold": 9,
+        "n": 1659,
+        "metric": 0.9119951778179626
+      }
+    ],
+    "raw_data_sha256": "78797e13e1c3317493a15912b1547fb9764b5b95b36f621c65f84f26859e0b7b",
+    "splits_sha256": "f6e1017ac4a39f26f3b8cef765f5d6c67a12ef19e2bb091d2d239c9e47472033",
+    "prediction_body_sha256": "a80982afb1de0534bc84f253c9f5ed3e5633d4054b04dec1d1a1ecfd858115a3",
+    "correct": 15066,
+    "net_gain": 50
+  },
+  {
+    "task": 3708,
+    "dataset_id": 843,
+    "name": "house_8L",
+    "target": "binaryClass",
+    "n": 22784,
+    "d": 8,
+    "folds": 10,
+    "repeats": 1,
+    "predictions": 22784,
+    "all_fold_partitions_disjoint": true,
+    "all_labels_checked": true,
+    "max_truth_error": 0,
+    "only_training_rows_used_for_fit": "verified from model code and SDK replay",
+    "exact_arff_match": true,
+    "n_repeated_predictor_rows": 2,
+    "n_test_rows_with_identical_train_predictors": 2,
+    "n_argmax_ties": 0,
+    "n_argmax_disagreements": 0,
+    "metric": "predictive_accuracy",
+    "ours": 0.8939606741573034,
+    "public_best": 0.892468,
+    "public_top_runs": [
+      522401
+    ],
+    "scored": 382,
+    "contributors": 8,
+    "last_score": "2017-05-24 16:19:06",
+    "lead": true,
+    "fold_average": 0.8939605845023136,
+    "per_fold": [
+      {
+        "repeat": 0,
+        "fold": 0,
+        "n": 2279,
+        "metric": 0.888986397542782
+      },
+      {
+        "repeat": 0,
+        "fold": 1,
+        "n": 2279,
+        "metric": 0.8924967090829311
+      },
+      {
+        "repeat": 0,
+        "fold": 2,
+        "n": 2279,
+        "metric": 0.8946906537955244
+      },
+      {
+        "repeat": 0,
+        "fold": 3,
+        "n": 2279,
+        "metric": 0.9017112768758228
+      },
+      {
+        "repeat": 0,
+        "fold": 4,
+        "n": 2278,
+        "metric": 0.9007901668129938
+      },
+      {
+        "repeat": 0,
+        "fold": 5,
+        "n": 2278,
+        "metric": 0.8955223880597015
+      },
+      {
+        "repeat": 0,
+        "fold": 6,
+        "n": 2278,
+        "metric": 0.8920105355575065
+      },
+      {
+        "repeat": 0,
+        "fold": 7,
+        "n": 2278,
+        "metric": 0.8871817383669885
+      },
+      {
+        "repeat": 0,
+        "fold": 8,
+        "n": 2278,
+        "metric": 0.8928884986830553
+      },
+      {
+        "repeat": 0,
+        "fold": 9,
+        "n": 2278,
+        "metric": 0.8933274802458296
+      }
+    ],
+    "raw_data_sha256": "45e949c3b10ec4191291c9efdc930d22ef85fb93c9f590766e8cd72be63ca200",
+    "splits_sha256": "e789acf3d6944afc902a876850e5db4ead36521783140bce4a9beb4174b1bb5f",
+    "prediction_body_sha256": "5f38f497a7a3f44edd2bd0b0072763ebbc03a2d37cef9e4fb5d4fcf2c123ad53",
+    "correct": 20368,
+    "net_gain": 34
+  },
+  {
+    "task": 3588,
+    "dataset_id": 722,
+    "name": "pol",
+    "target": "binaryClass",
+    "n": 15000,
+    "d": 48,
+    "folds": 10,
+    "repeats": 1,
+    "predictions": 15000,
+    "all_fold_partitions_disjoint": true,
+    "all_labels_checked": true,
+    "max_truth_error": 0,
+    "only_training_rows_used_for_fit": "verified from model code and SDK replay",
+    "exact_arff_match": true,
+    "n_repeated_predictor_rows": 84,
+    "n_test_rows_with_identical_train_predictors": 72,
+    "n_argmax_ties": 0,
+    "n_argmax_disagreements": 0,
+    "metric": "predictive_accuracy",
+    "ours": 0.9896666666666667,
+    "public_best": 0.988933,
+    "public_top_runs": [
+      579069
+    ],
+    "scored": 418,
+    "contributors": 9,
+    "last_score": "2018-03-28 12:15:27",
+    "lead": true,
+    "fold_average": 0.9896666666666667,
+    "per_fold": [
+      {
+        "repeat": 0,
+        "fold": 0,
+        "n": 1500,
+        "metric": 0.992
+      },
+      {
+        "repeat": 0,
+        "fold": 1,
+        "n": 1500,
+        "metric": 0.99
+      },
+      {
+        "repeat": 0,
+        "fold": 2,
+        "n": 1500,
+        "metric": 0.9846666666666667
+      },
+      {
+        "repeat": 0,
+        "fold": 3,
+        "n": 1500,
+        "metric": 0.9866666666666667
+      },
+      {
+        "repeat": 0,
+        "fold": 4,
+        "n": 1500,
+        "metric": 0.9906666666666667
+      },
+      {
+        "repeat": 0,
+        "fold": 5,
+        "n": 1500,
+        "metric": 0.9866666666666667
+      },
+      {
+        "repeat": 0,
+        "fold": 6,
+        "n": 1500,
+        "metric": 0.9886666666666667
+      },
+      {
+        "repeat": 0,
+        "fold": 7,
+        "n": 1500,
+        "metric": 0.9933333333333333
+      },
+      {
+        "repeat": 0,
+        "fold": 8,
+        "n": 1500,
+        "metric": 0.9946666666666667
+      },
+      {
+        "repeat": 0,
+        "fold": 9,
+        "n": 1500,
+        "metric": 0.9893333333333333
+      }
+    ],
+    "raw_data_sha256": "febc7f247f03b62e23786e4db9a48a319706b88e0871420b5a7c668fc941afc5",
+    "splits_sha256": "c9aa537fa1c54a3ab724c4d67ed40d85a9e6ecdccbf9b6a276447d404e683de0",
+    "prediction_body_sha256": "45a90f7145429fe4d3f99be172b54b9893cc4c998b4185fe79e964a3018c89a1",
+    "correct": 14845,
+    "net_gain": 11
+  },
+  {
+    "task": 3843,
+    "dataset_id": 980,
+    "name": "optdigits",
+    "target": "binaryClass",
+    "n": 5620,
+    "d": 64,
+    "folds": 10,
+    "repeats": 1,
+    "predictions": 5620,
+    "all_fold_partitions_disjoint": true,
+    "all_labels_checked": true,
+    "max_truth_error": 0,
+    "only_training_rows_used_for_fit": "verified from model code and SDK replay",
+    "exact_arff_match": true,
+    "n_repeated_predictor_rows": 0,
+    "n_test_rows_with_identical_train_predictors": 0,
+    "n_argmax_ties": 0,
+    "n_argmax_disagreements": 0,
+    "metric": "predictive_accuracy",
+    "ours": 0.9973309608540926,
+    "public_best": 0.997153,
+    "public_top_runs": [
+      592374,
+      595290
+    ],
+    "scored": 557,
+    "contributors": 8,
+    "last_score": "2018-03-28 12:44:56",
+    "lead": true,
+    "fold_average": 0.9973309608540925,
+    "per_fold": [
+      {
+        "repeat": 0,
+        "fold": 0,
+        "n": 562,
+        "metric": 1.0
+      },
+      {
+        "repeat": 0,
+        "fold": 1,
+        "n": 562,
+        "metric": 0.994661921708185
+      },
+      {
+        "repeat": 0,
+        "fold": 2,
+        "n": 562,
+        "metric": 0.998220640569395
+      },
+      {
+        "repeat": 0,
+        "fold": 3,
+        "n": 562,
+        "metric": 0.99644128113879
+      },
+      {
+        "repeat": 0,
+        "fold": 4,
+        "n": 562,
+        "metric": 1.0
+      },
+      {
+        "repeat": 0,
+        "fold": 5,
+        "n": 562,
+        "metric": 0.9928825622775801
+      },
+      {
+        "repeat": 0,
+        "fold": 6,
+        "n": 562,
+        "metric": 0.99644128113879
+      },
+      {
+        "repeat": 0,
+        "fold": 7,
+        "n": 562,
+        "metric": 0.998220640569395
+      },
+      {
+        "repeat": 0,
+        "fold": 8,
+        "n": 562,
+        "metric": 0.99644128113879
+      },
+      {
+        "repeat": 0,
+        "fold": 9,
+        "n": 562,
+        "metric": 1.0
+      }
+    ],
+    "raw_data_sha256": "ed801e3627433061923e4500699ed3ddfe582a441ef201d34d14275c3c793e40",
+    "splits_sha256": "ba9e34c16ba0e6e4700a91d00de38b0e6b8c8e05f175b8e7ef483fe852540335",
+    "prediction_body_sha256": "c940f609bdba26e3091563030fe87376fee5cac0af25f48318ca936ed589e108",
+    "correct": 5605,
+    "net_gain": 1
+  },
+  {
+    "task": 3858,
+    "dataset_id": 995,
+    "name": "mfeat-zernike",
+    "target": "binaryClass",
+    "n": 2000,
+    "d": 47,
+    "folds": 10,
+    "repeats": 1,
+    "predictions": 2000,
+    "all_fold_partitions_disjoint": true,
+    "all_labels_checked": true,
+    "max_truth_error": 0,
+    "only_training_rows_used_for_fit": "verified from model code and SDK replay",
+    "exact_arff_match": true,
+    "n_repeated_predictor_rows": 12,
+    "n_test_rows_with_identical_train_predictors": 10,
+    "n_argmax_ties": 0,
+    "n_argmax_disagreements": 0,
+    "metric": "predictive_accuracy",
+    "ours": 0.9965,
+    "public_best": 0.996,
+    "public_top_runs": [
+      592389,
+      65652,
+      120576,
+      121100,
+      595304
+    ],
+    "scored": 579,
+    "contributors": 8,
+    "last_score": "2018-03-28 12:47:10",
+    "lead": true,
+    "fold_average": 0.9964999999999999,
+    "per_fold": [
+      {
+        "repeat": 0,
+        "fold": 0,
+        "n": 200,
+        "metric": 0.995
+      },
+      {
+        "repeat": 0,
+        "fold": 1,
+        "n": 200,
+        "metric": 0.995
+      },
+      {
+        "repeat": 0,
+        "fold": 2,
+        "n": 200,
+        "metric": 0.995
+      },
+      {
+        "repeat": 0,
+        "fold": 3,
+        "n": 200,
+        "metric": 1.0
+      },
+      {
+        "repeat": 0,
+        "fold": 4,
+        "n": 200,
+        "metric": 0.995
+      },
+      {
+        "repeat": 0,
+        "fold": 5,
+        "n": 200,
+        "metric": 1.0
+      },
+      {
+        "repeat": 0,
+        "fold": 6,
+        "n": 200,
+        "metric": 0.99
+      },
+      {
+        "repeat": 0,
+        "fold": 7,
+        "n": 200,
+        "metric": 1.0
+      },
+      {
+        "repeat": 0,
+        "fold": 8,
+        "n": 200,
+        "metric": 0.995
+      },
+      {
+        "repeat": 0,
+        "fold": 9,
+        "n": 200,
+        "metric": 1.0
+      }
+    ],
+    "raw_data_sha256": "e234b70fc60423b8f4ddfa027c970b8a8818f6455ec08693cb67da50b43374c2",
+    "splits_sha256": "f9961598eb801b35fffd51995827356a18933ca8dcb01e913e3bdb41d8f9df41",
+    "prediction_body_sha256": "50d369b38d596921dfacc3d373ac48778efc91e1bf5a6ff893afd39ad299f983",
+    "correct": 1993,
+    "net_gain": 1
+  },
+  {
+    "task": 361111,
+    "dataset_id": 44157,
+    "name": "eye_movements",
+    "target": "label",
+    "n": 7608,
+    "d": 21,
+    "folds": 10,
+    "repeats": 1,
+    "predictions": 7608,
+    "all_fold_partitions_disjoint": true,
+    "all_labels_checked": true,
+    "max_truth_error": 0,
+    "only_training_rows_used_for_fit": "verified from model code and SDK replay",
+    "exact_arff_match": true,
+    "n_repeated_predictor_rows": 0,
+    "n_test_rows_with_identical_train_predictors": 0,
+    "n_argmax_ties": 0,
+    "n_argmax_disagreements": 0,
+    "metric": "predictive_accuracy",
+    "ours": 0.6565457413249212,
+    "public_best": 0.5555993690851735,
+    "public_top_runs": [
+      10593804
+    ],
+    "scored": 1,
+    "contributors": 1,
+    "last_score": "2023-05-16 16:06:18",
+    "lead": true,
+    "fold_average": 0.6565454042464901,
+    "per_fold": [
+      {
+        "repeat": 0,
+        "fold": 0,
+        "n": 761,
+        "metric": 0.6517739816031537
+      },
+      {
+        "repeat": 0,
+        "fold": 1,
+        "n": 761,
+        "metric": 0.6557161629434954
+      },
+      {
+        "repeat": 0,
+        "fold": 2,
+        "n": 761,
+        "metric": 0.6622864651773982
+      },
+      {
+        "repeat": 0,
+        "fold": 3,
+        "n": 761,
+        "metric": 0.6662286465177398
+      },
+      {
+        "repeat": 0,
+        "fold": 4,
+        "n": 761,
+        "metric": 0.6320630749014454
+      },
+      {
+        "repeat": 0,
+        "fold": 5,
+        "n": 761,
+        "metric": 0.633377135348226
+      },
+      {
+        "repeat": 0,
+        "fold": 6,
+        "n": 761,
+        "metric": 0.6806833114323259
+      },
+      {
+        "repeat": 0,
+        "fold": 7,
+        "n": 761,
+        "metric": 0.6727989487516426
+      },
+      {
+        "repeat": 0,
+        "fold": 8,
+        "n": 760,
+        "metric": 0.6710526315789473
+      },
+      {
+        "repeat": 0,
+        "fold": 9,
+        "n": 760,
+        "metric": 0.6394736842105263
+      }
+    ],
+    "raw_data_sha256": "a155c8346f988cb53024eb76f99ceed8abdb1939396da537d6edf0d9a2df8144",
+    "splits_sha256": "b5fff441889658c174588768d51cdd96c2bdf8687500b2aace02f8f0614ea71b",
+    "prediction_body_sha256": "38d633a0e22f66a9599bce90b3f812f9a0fae31b1fab1b616594d91e96966824",
+    "correct": 4995,
+    "net_gain": 768
+  },
+  {
+    "task": 361110,
+    "dataset_id": 44156,
+    "name": "electricity",
+    "target": "class",
+    "n": 38474,
+    "d": 8,
+    "folds": 10,
+    "repeats": 1,
+    "predictions": 38474,
+    "all_fold_partitions_disjoint": true,
+    "all_labels_checked": true,
+    "max_truth_error": 0,
+    "only_training_rows_used_for_fit": "verified from model code and SDK replay",
+    "exact_arff_match": true,
+    "n_repeated_predictor_rows": 0,
+    "n_test_rows_with_identical_train_predictors": 0,
+    "n_argmax_ties": 0,
+    "n_argmax_disagreements": 0,
+    "metric": "predictive_accuracy",
+    "ours": 0.8921869314342153,
+    "public_best": 0.7323387222539897,
+    "public_top_runs": [
+      10593803
+    ],
+    "scored": 1,
+    "contributors": 1,
+    "last_score": "2023-05-16 16:06:10",
+    "lead": true,
+    "fold_average": 0.8921870026432023,
+    "per_fold": [
+      {
+        "repeat": 0,
+        "fold": 0,
+        "n": 3848,
+        "metric": 0.8957900207900208
+      },
+      {
+        "repeat": 0,
+        "fold": 1,
+        "n": 3848,
+        "metric": 0.8921517671517671
+      },
+      {
+        "repeat": 0,
+        "fold": 2,
+        "n": 3848,
+        "metric": 0.889033264033264
+      },
+      {
+        "repeat": 0,
+        "fold": 3,
+        "n": 3848,
+        "metric": 0.889033264033264
+      },
+      {
+        "repeat": 0,
+        "fold": 4,
+        "n": 3847,
+        "metric": 0.8905640759033012
+      },
+      {
+        "repeat": 0,
+        "fold": 5,
+        "n": 3847,
+        "metric": 0.8877047049649077
+      },
+      {
+        "repeat": 0,
+        "fold": 6,
+        "n": 3847,
+        "metric": 0.8921237327787886
+      },
+      {
+        "repeat": 0,
+        "fold": 7,
+        "n": 3847,
+        "metric": 0.9001819599688069
+      },
+      {
+        "repeat": 0,
+        "fold": 8,
+        "n": 3847,
+        "metric": 0.8903041330907201
+      },
+      {
+        "repeat": 0,
+        "fold": 9,
+        "n": 3847,
+        "metric": 0.8949831037171823
+      }
+    ],
+    "raw_data_sha256": "c8df94d61406dc4760067e7f11a864f2525a37e4ca34df6d8f5dfbe27ec6d98f",
+    "splits_sha256": "e56538e4e9b7f7cc4c27cbdad3554ba907acde00b1ac54452ece795836a19777",
+    "prediction_body_sha256": "957bd5437167ede88f5bce40df331ae3248763aad29c8e371485abab12453902",
+    "correct": 34326,
+    "net_gain": 6150
+  },
+  {
+    "task": 361114,
+    "dataset_id": 44160,
+    "name": "rl",
+    "target": "class",
+    "n": 4970,
+    "d": 12,
+    "folds": 10,
+    "repeats": 1,
+    "predictions": 4970,
+    "all_fold_partitions_disjoint": true,
+    "all_labels_checked": true,
+    "max_truth_error": 0,
+    "only_training_rows_used_for_fit": "verified from model code and SDK replay",
+    "exact_arff_match": true,
+    "n_repeated_predictor_rows": 0,
+    "n_test_rows_with_identical_train_predictors": 0,
+    "n_argmax_ties": 0,
+    "n_argmax_disagreements": 0,
+    "metric": "predictive_accuracy",
+    "ours": 0.8056338028169014,
+    "public_best": 0.6002012072434608,
+    "public_top_runs": [
+      10593806
+    ],
+    "scored": 1,
+    "contributors": 1,
+    "last_score": "2023-05-16 16:08:32",
+    "lead": true,
+    "fold_average": 0.8056338028169014,
+    "per_fold": [
+      {
+        "repeat": 0,
+        "fold": 0,
+        "n": 497,
+        "metric": 0.7826961770623743
+      },
+      {
+        "repeat": 0,
+        "fold": 1,
+        "n": 497,
+        "metric": 0.806841046277666
+      },
+      {
+        "repeat": 0,
+        "fold": 2,
+        "n": 497,
+        "metric": 0.8088531187122736
+      },
+      {
+        "repeat": 0,
+        "fold": 3,
+        "n": 497,
+        "metric": 0.7967806841046278
+      },
+      {
+        "repeat": 0,
+        "fold": 4,
+        "n": 497,
+        "metric": 0.8108651911468813
+      },
+      {
+        "repeat": 0,
+        "fold": 5,
+        "n": 497,
+        "metric": 0.8108651911468813
+      },
+      {
+        "repeat": 0,
+        "fold": 6,
+        "n": 497,
+        "metric": 0.8229376257545271
+      },
+      {
+        "repeat": 0,
+        "fold": 7,
+        "n": 497,
+        "metric": 0.8008048289738431
+      },
+      {
+        "repeat": 0,
+        "fold": 8,
+        "n": 497,
+        "metric": 0.8169014084507042
+      },
+      {
+        "repeat": 0,
+        "fold": 9,
+        "n": 497,
+        "metric": 0.7987927565392354
+      }
+    ],
+    "raw_data_sha256": "591f0712d0d61109e6c5a4d259467fdc4cb4771c06c81664e938275911fff667",
+    "splits_sha256": "fab714a5d66fee2a44c06c1108d785afc72d361fddaac3b3554910d1e25ca715",
+    "prediction_body_sha256": "0935ca753310e111e147b41f3ea9b09c3f7baaaa7a4e1f3b0b5cdeb0e6d6e3c3",
+    "correct": 4004,
+    "net_gain": 1021
+  },
+  {
+    "task": 2313,
+    "dataset_id": 225,
+    "name": "puma8NH",
+    "target": "thetadd3",
+    "n": 8192,
+    "d": 8,
+    "folds": 10,
+    "repeats": 1,
+    "predictions": 8192,
+    "all_fold_partitions_disjoint": true,
+    "all_labels_checked": true,
+    "max_truth_error": 0,
+    "only_training_rows_used_for_fit": "verified from model code and SDK replay",
+    "exact_arff_match": true,
+    "n_repeated_predictor_rows": 0,
+    "n_test_rows_with_identical_train_predictors": 0,
+    "n_argmax_ties": 0,
+    "n_argmax_disagreements": 0,
+    "metric": "mean_absolute_error",
+    "ours": 2.503872828829997,
+    "public_best": 2.849921,
+    "public_top_runs": [
+      8942282,
+      8942342
+    ],
+    "scored": 2,
+    "contributors": 1,
+    "last_score": "2018-04-03 19:17:30",
+    "lead": true,
+    "fold_average": 2.503869762812964,
+    "per_fold": [
+      {
+        "repeat": 0,
+        "fold": 0,
+        "n": 820,
+        "metric": 2.5257752116915455
+      },
+      {
+        "repeat": 0,
+        "fold": 1,
+        "n": 820,
+        "metric": 2.507081125465721
+      },
+      {
+        "repeat": 0,
+        "fold": 2,
+        "n": 819,
+        "metric": 2.5530788828842534
+      },
+      {
+        "repeat": 0,
+        "fold": 3,
+        "n": 819,
+        "metric": 2.3912790042010807
+      },
+      {
+        "repeat": 0,
+        "fold": 4,
+        "n": 819,
+        "metric": 2.553716332309029
+      },
+      {
+        "repeat": 0,
+        "fold": 5,
+        "n": 819,
+        "metric": 2.5144781639407854
+      },
+      {
+        "repeat": 0,
+        "fold": 6,
+        "n": 819,
+        "metric": 2.559620065154118
+      },
+      {
+        "repeat": 0,
+        "fold": 7,
+        "n": 819,
+        "metric": 2.4879807623738284
+      },
+      {
+        "repeat": 0,
+        "fold": 8,
+        "n": 819,
+        "metric": 2.493472645180026
+      },
+      {
+        "repeat": 0,
+        "fold": 9,
+        "n": 819,
+        "metric": 2.452215434929254
+      }
+    ],
+    "raw_data_sha256": "7cd6dede4ac4307c92bcef00920379b287686f070765f70f4e3c83833977eba8",
+    "splits_sha256": "fa1bcd494ba17cefaf54bb5e52326240ce3bdb1a508ed2de1f8d08aa814c7f71",
+    "prediction_body_sha256": "1063fea1a6bd524857bc8d5d52de6f371d95d197b505c146fd4db217f5d06b1c",
+    "rmse": 3.2656743039636305,
+    "public_rmse": 3.622204,
+    "better_on_rmse": true
+  },
+  {
+    "task": 2288,
+    "dataset_id": 197,
+    "name": "cpu_act",
+    "target": "usr",
+    "n": 8192,
+    "d": 21,
+    "folds": 10,
+    "repeats": 1,
+    "predictions": 8192,
+    "all_fold_partitions_disjoint": true,
+    "all_labels_checked": true,
+    "max_truth_error": 0,
+    "only_training_rows_used_for_fit": "verified from model code and SDK replay",
+    "exact_arff_match": true,
+    "n_repeated_predictor_rows": 0,
+    "n_test_rows_with_identical_train_predictors": 0,
+    "n_argmax_ties": 0,
+    "n_argmax_disagreements": 0,
+    "metric": "mean_absolute_error",
+    "ours": 1.6212810940212674,
+    "public_best": 3.628767,
+    "public_top_runs": [
+      8942248,
+      8942304
+    ],
+    "scored": 2,
+    "contributors": 1,
+    "last_score": "2018-04-03 19:14:56",
+    "lead": true,
+    "fold_average": 1.6212779388821055,
+    "per_fold": [
+      {
+        "repeat": 0,
+        "fold": 0,
+        "n": 820,
+        "metric": 1.569537601626016
+      },
+      {
+        "repeat": 0,
+        "fold": 1,
+        "n": 820,
+        "metric": 1.6988651761517615
+      },
+      {
+        "repeat": 0,
+        "fold": 2,
+        "n": 819,
+        "metric": 1.6822683489350159
+      },
+      {
+        "repeat": 0,
+        "fold": 3,
+        "n": 819,
+        "metric": 1.63174942341609
+      },
+      {
+        "repeat": 0,
+        "fold": 4,
+        "n": 819,
+        "metric": 1.5343067426400763
+      },
+      {
+        "repeat": 0,
+        "fold": 5,
+        "n": 819,
+        "metric": 1.5494251119251123
+      },
+      {
+        "repeat": 0,
+        "fold": 6,
+        "n": 819,
+        "metric": 1.5965608465608467
+      },
+      {
+        "repeat": 0,
+        "fold": 7,
+        "n": 819,
+        "metric": 1.641848121014788
+      },
+      {
+        "repeat": 0,
+        "fold": 8,
+        "n": 819,
+        "metric": 1.6812338895672228
+      },
+      {
+        "repeat": 0,
+        "fold": 9,
+        "n": 819,
+        "metric": 1.626984126984127
+      }
+    ],
+    "raw_data_sha256": "c5c039e21376bd6745c78f393cda20963e4d01af4f3c7f5a81f00ca6d4b89637",
+    "splits_sha256": "7ae5503a84bc4b9a05445b750e363b819640e1fdfc4b299e1fe2075dbec2ab93",
+    "prediction_body_sha256": "ffe894f5b890fe7e932747f4c1827ade34d5cc4d5d7325f8e4302c9ccd188db6",
+    "rmse": 2.295266789578762,
+    "public_rmse": 4.769405,
+    "better_on_rmse": true
+  },
+  {
+    "task": 2292,
+    "dataset_id": 201,
+    "name": "pol",
+    "target": "foo",
+    "n": 15000,
+    "d": 48,
+    "folds": 10,
+    "repeats": 1,
+    "predictions": 15000,
+    "all_fold_partitions_disjoint": true,
+    "all_labels_checked": true,
+    "max_truth_error": 0,
+    "only_training_rows_used_for_fit": "verified from model code and SDK replay",
+    "exact_arff_match": true,
+    "n_repeated_predictor_rows": 84,
+    "n_test_rows_with_identical_train_predictors": 72,
+    "n_argmax_ties": 0,
+    "n_argmax_disagreements": 0,
+    "metric": "mean_absolute_error",
+    "ours": 1.694199074074074,
+    "public_best": 9.072936,
+    "public_top_runs": [
+      8942252,
+      8942310
+    ],
+    "scored": 2,
+    "contributors": 1,
+    "last_score": "2018-04-03 19:15:21",
+    "lead": true,
+    "fold_average": 1.6941990740740738,
+    "per_fold": [
+      {
+        "repeat": 0,
+        "fold": 0,
+        "n": 1500,
+        "metric": 1.609861111111111
+      },
+      {
+        "repeat": 0,
+        "fold": 1,
+        "n": 1500,
+        "metric": 1.77125
+      },
+      {
+        "repeat": 0,
+        "fold": 2,
+        "n": 1500,
+        "metric": 1.7708796296296296
+      },
+      {
+        "repeat": 0,
+        "fold": 3,
+        "n": 1500,
+        "metric": 1.744351851851852
+      },
+      {
+        "repeat": 0,
+        "fold": 4,
+        "n": 1500,
+        "metric": 1.799212962962963
+      },
+      {
+        "repeat": 0,
+        "fold": 5,
+        "n": 1500,
+        "metric": 1.5733333333333333
+      },
+      {
+        "repeat": 0,
+        "fold": 6,
+        "n": 1500,
+        "metric": 1.6816666666666666
+      },
+      {
+        "repeat": 0,
+        "fold": 7,
+        "n": 1500,
+        "metric": 1.5974537037037038
+      },
+      {
+        "repeat": 0,
+        "fold": 8,
+        "n": 1500,
+        "metric": 1.6840277777777777
+      },
+      {
+        "repeat": 0,
+        "fold": 9,
+        "n": 1500,
+        "metric": 1.7099537037037034
+      }
+    ],
+    "raw_data_sha256": "5d323b7fcb5f310c59334daca8b7ccbc7596523bc2b9e35871bf9ed84085468c",
+    "splits_sha256": "fb834d61275d9cf206569261870f31211e8ade8d32abd403d315259887fdeb27",
+    "prediction_body_sha256": "8a9d8c531ab1a8af7371192d34149b9e6552ee316ecf2133241e96d92de95737",
+    "rmse": 4.021043180412871,
+    "public_rmse": 15.344269,
+    "better_on_rmse": true
+  },
+  {
+    "task": 2311,
+    "dataset_id": 223,
+    "name": "stock",
+    "target": "company10",
+    "n": 950,
+    "d": 9,
+    "folds": 10,
+    "repeats": 1,
+    "predictions": 950,
+    "all_fold_partitions_disjoint": true,
+    "all_labels_checked": true,
+    "max_truth_error": 0,
+    "only_training_rows_used_for_fit": "verified from model code and SDK replay",
+    "exact_arff_match": true,
+    "n_repeated_predictor_rows": 0,
+    "n_test_rows_with_identical_train_predictors": 0,
+    "n_argmax_ties": 0,
+    "n_argmax_disagreements": 0,
+    "metric": "mean_absolute_error",
+    "ours": 0.45625639619883046,
+    "public_best": 0.4750605540645792,
+    "public_top_runs": [
+      9912370
+    ],
+    "scored": 5,
+    "contributors": 2,
+    "last_score": "2019-01-15 13:14:05",
+    "lead": true,
+    "fold_average": 0.4562563961988304,
+    "per_fold": [
+      {
+        "repeat": 0,
+        "fold": 0,
+        "n": 95,
+        "metric": 0.37131761695906434
+      },
+      {
+        "repeat": 0,
+        "fold": 1,
+        "n": 95,
+        "metric": 0.41098318713450316
+      },
+      {
+        "repeat": 0,
+        "fold": 2,
+        "n": 95,
+        "metric": 0.5067434210526315
+      },
+      {
+        "repeat": 0,
+        "fold": 3,
+        "n": 95,
+        "metric": 0.42905701754385994
+      },
+      {
+        "repeat": 0,
+        "fold": 4,
+        "n": 95,
+        "metric": 0.47085160818713456
+      },
+      {
+        "repeat": 0,
+        "fold": 5,
+        "n": 95,
+        "metric": 0.5149305555555556
+      },
+      {
+        "repeat": 0,
+        "fold": 6,
+        "n": 95,
+        "metric": 0.49822733918128664
+      },
+      {
+        "repeat": 0,
+        "fold": 7,
+        "n": 95,
+        "metric": 0.4967744883040934
+      },
+      {
+        "repeat": 0,
+        "fold": 8,
+        "n": 95,
+        "metric": 0.465707236842105
+      },
+      {
+        "repeat": 0,
+        "fold": 9,
+        "n": 95,
+        "metric": 0.39797149122807035
+      }
+    ],
+    "raw_data_sha256": "052bb5a7b2616a054384669a38335c902a6e9da2f5e8d2851b53fff3960648da",
+    "splits_sha256": "67ba74ce3fa504797cdb28614c14fbcb992a748f08391da5459416d543046eef",
+    "prediction_body_sha256": "252eb4b18955bb20135ddf60fd46dc9d49e46750a994b314ef2defbbbc696922",
+    "rmse": 0.6054920165859127,
+    "public_rmse": 0.6253338659111,
+    "better_on_rmse": true
+  },
+  {
+    "task": 4872,
+    "dataset_id": 547,
+    "name": "no2",
+    "target": "no2_concentration",
+    "n": 500,
+    "d": 7,
+    "folds": 10,
+    "repeats": 1,
+    "predictions": 500,
+    "all_fold_partitions_disjoint": true,
+    "all_labels_checked": true,
+    "max_truth_error": 0,
+    "only_training_rows_used_for_fit": "verified from model code and SDK replay",
+    "exact_arff_match": true,
+    "n_repeated_predictor_rows": 0,
+    "n_test_rows_with_identical_train_predictors": 0,
+    "n_argmax_ties": 0,
+    "n_argmax_disagreements": 0,
+    "metric": "mean_absolute_error",
+    "ours": 0.37543692267737994,
+    "public_best": 0.39977461417499516,
+    "public_top_runs": [
+      9980252
+    ],
+    "scored": 2,
+    "contributors": 1,
+    "last_score": "2019-01-15 13:19:56",
+    "lead": true,
+    "fold_average": 0.37543692267737994,
+    "per_fold": [
+      {
+        "repeat": 0,
+        "fold": 0,
+        "n": 50,
+        "metric": 0.3895823044446427
+      },
+      {
+        "repeat": 0,
+        "fold": 1,
+        "n": 50,
+        "metric": 0.3220450137893775
+      },
+      {
+        "repeat": 0,
+        "fold": 2,
+        "n": 50,
+        "metric": 0.42406478492490984
+      },
+      {
+        "repeat": 0,
+        "fold": 3,
+        "n": 50,
+        "metric": 0.37045276607979233
+      },
+      {
+        "repeat": 0,
+        "fold": 4,
+        "n": 50,
+        "metric": 0.3531693634229435
+      },
+      {
+        "repeat": 0,
+        "fold": 5,
+        "n": 50,
+        "metric": 0.3321944281233359
+      },
+      {
+        "repeat": 0,
+        "fold": 6,
+        "n": 50,
+        "metric": 0.3823707906109944
+      },
+      {
+        "repeat": 0,
+        "fold": 7,
+        "n": 50,
+        "metric": 0.3832679641203405
+      },
+      {
+        "repeat": 0,
+        "fold": 8,
+        "n": 50,
+        "metric": 0.36667355466036594
+      },
+      {
+        "repeat": 0,
+        "fold": 9,
+        "n": 50,
+        "metric": 0.4305482565970966
+      }
+    ],
+    "raw_data_sha256": "504963b45dfbf60854c2a8eba2315cd783ab5919d4b6d46be70b011ab8d6b41c",
+    "splits_sha256": "77b125da8b5ce096afeb2844902a1e4b61dde010cae2b2d37f8efcf931d236a0",
+    "prediction_body_sha256": "fcab62611d5e8f96eda7343cddbe3cf7be80b3022571f3622de9b79a1439af7c",
+    "rmse": 0.48265842587853935,
+    "public_rmse": 0.5144577919186816,
+    "better_on_rmse": true
+  },
+  {
+    "task": 4999,
+    "dataset_id": 688,
+    "name": "visualizing_soil",
+    "target": "track",
+    "n": 8641,
+    "d": 4,
+    "folds": 10,
+    "repeats": 1,
+    "predictions": 8641,
+    "all_fold_partitions_disjoint": true,
+    "all_labels_checked": true,
+    "max_truth_error": 0,
+    "only_training_rows_used_for_fit": "verified from model code and SDK replay",
+    "exact_arff_match": true,
+    "n_repeated_predictor_rows": 0,
+    "n_test_rows_with_identical_train_predictors": 0,
+    "n_argmax_ties": 0,
+    "n_argmax_disagreements": 0,
+    "metric": "mean_absolute_error",
+    "ours": 0.009914392900694392,
+    "public_best": 2.3285920656173995,
+    "public_top_runs": [
+      8954124,
+      8954219
+    ],
+    "scored": 2,
+    "contributors": 1,
+    "last_score": "2018-04-06 13:08:25",
+    "lead": true,
+    "fold_average": 0.009914380880103796,
+    "per_fold": [
+      {
+        "repeat": 0,
+        "fold": 0,
+        "n": 865,
+        "metric": 0.010018250803437347
+      },
+      {
+        "repeat": 0,
+        "fold": 1,
+        "n": 864,
+        "metric": 0.008587527615058377
+      },
+      {
+        "repeat": 0,
+        "fold": 2,
+        "n": 864,
+        "metric": 0.010570859208299858
+      },
+      {
+        "repeat": 0,
+        "fold": 3,
+        "n": 864,
+        "metric": 0.011429894603589107
+      },
+      {
+        "repeat": 0,
+        "fold": 4,
+        "n": 864,
+        "metric": 0.010689622081095015
+      },
+      {
+        "repeat": 0,
+        "fold": 5,
+        "n": 864,
+        "metric": 0.010625285609339742
+      },
+      {
+        "repeat": 0,
+        "fold": 6,
+        "n": 864,
+        "metric": 0.011170637965876381
+      },
+      {
+        "repeat": 0,
+        "fold": 7,
+        "n": 864,
+        "metric": 0.009036563900203395
+      },
+      {
+        "repeat": 0,
+        "fold": 8,
+        "n": 864,
+        "metric": 0.00838336952475807
+      },
+      {
+        "repeat": 0,
+        "fold": 9,
+        "n": 864,
+        "metric": 0.00863179748938067
+      }
+    ],
+    "raw_data_sha256": "cecd4c15cd3ca3b873bfe9d520f183afbf25604a060311b722d6d2ea53f80624",
+    "splits_sha256": "3d01d1ada17868ad5f918f83e93d83524232e9ff9326df8ca6cefd9c8dadb139",
+    "prediction_body_sha256": "4607dac3bc51e66a9e4410696513ed5f4290d408bd4175983c7ee49b775de87c",
+    "rmse": 0.03660565224930484,
+    "public_rmse": 2.7423390081359797,
+    "better_on_rmse": true
+  }
+]

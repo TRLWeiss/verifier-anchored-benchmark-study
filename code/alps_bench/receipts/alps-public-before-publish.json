@@ -1,0 +1,30 @@
+{
+  "anon": true,
+  "columnNames": [
+    "Results",
+    "Task: Fact Sheet Answers ALPS-Bench Test Scores",
+    "# Participant Date ID Code URL Paper URL Team / affiliation (max 40 characters) Method name (max 60 characters) Trained or fine-tuned on ALPS-Bench? CS RE AGG"
+  ],
+  "page": "https://www.codabench.org/competitions/18592/#/results-tab",
+  "read": "2026-12-24T17:25:44.281Z",
+  "rows": [
+    {
+      "cells": [
+        "1",
+        "Athanasios Masouris",
+        "2026-11-11 04:45",
+        "1046763",
+        "https://github.com/Shell-OSS/cando",
+        "https://arxiv.org/abs/2610.10044",
+        "Shell",
+        "CANDO",
+        "No",
+        "0.826",
+        "0.423",
+        "0.624"
+      ],
+      "profile": "/user/tmasouris/"
+    }
+  ],
+  "summary": "1 total"
+}

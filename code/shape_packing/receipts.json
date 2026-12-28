@@ -1,0 +1,4342 @@
+{
+  "94_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:13:30.858066+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 10.0000000002,
+        "previous_best_s": 11.045640116845702,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "AI agent swarm: omp + deepseek-v4.1-flash workers, upstream packer_rs, verified with scripts/verify_exact.py",
+    "verified_at": "2026-12-26T18:13:31.268081+00:00",
+    "input_sha256": "ad0706b4afc65509473217f57afc588baf0fb84711a3adfc19d73f8b2666b0d3"
+  },
+  "90_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:13:48.449528+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 10.0000000002,
+        "previous_best_s": 10.78970602195126,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "AI agent swarm: omp + deepseek-v4.1-flash workers, upstream packer_rs, verified with scripts/verify_exact.py",
+    "verified_at": "2026-12-26T18:13:48.859370+00:00",
+    "input_sha256": "4bea0a8ce271f3e87834c2101a4554046dacf9f24b473a03f55074e7e5a280ac"
+  },
+  "81_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:13:56.365039+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.596194078496353,
+        "previous_best_s": 4.8794916397489665,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "AI agent swarm: omp + deepseek-v4.1-flash workers, upstream packer_rs, verified with scripts/verify_exact.py",
+    "verified_at": "2026-12-26T18:13:56.691074+00:00",
+    "input_sha256": "458369fbf68409d334b5e0b946242c4bc6c303c35167aa684ed14ecad107a509"
+  },
+  "97_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:14:04.111265+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.121320344260624,
+        "previous_best_s": 4.320023762164313,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "AI agent swarm: omp + deepseek-v4.1-flash workers, upstream packer_rs, verified with scripts/verify_exact.py",
+    "verified_at": "2026-12-26T18:14:04.426603+00:00",
+    "input_sha256": "670b6685199a4a19d1857c3f81de88b4b65cd221c2a4a0b43d5154ec6ffdf2b3"
+  },
+  "84_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:14:12.393721+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.889087297186145,
+        "previous_best_s": 3.9358485157424354,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "AI agent swarm: omp + deepseek-v4.1-flash workers, upstream packer_rs, verified with scripts/verify_exact.py",
+    "verified_at": "2026-12-26T18:14:12.772106+00:00",
+    "input_sha256": "b6d7ef4be1840da6caf4934456ba1b8cdb90883c41b5945a85aba74a6245f7af"
+  },
+  "96_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:14:20.290305+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.949747469146457,
+        "previous_best_s": 4.991678911652797,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "AI agent swarm: omp + deepseek-v4.1-flash workers, upstream packer_rs, verified with scripts/verify_exact.py",
+    "verified_at": "2026-12-26T18:14:20.667574+00:00",
+    "input_sha256": "de577a766aa16fd4e774fccfce5f1b0685b1ed319ce621b856802d2df95fc6a6"
+  },
+  "95_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:14:28.215484+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.949747469146457,
+        "previous_best_s": 4.978188348769251,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "AI agent swarm: omp + deepseek-v4.1-flash workers, upstream packer_rs, verified with scripts/verify_exact.py",
+    "verified_at": "2026-12-26T18:14:28.827905+00:00",
+    "input_sha256": "34ee5c204d0871e34304593312d0c2884a42b1fd0a2479ec09145f3bc2f04444"
+  },
+  "60_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:14:36.285876+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.4142135629504162,
+        "previous_best_s": 3.419222824500596,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "AI agent swarm: omp + deepseek-v4.1-flash workers, upstream packer_rs, verified with scripts/verify_exact.py",
+    "verified_at": "2026-12-26T18:14:36.655909+00:00",
+    "input_sha256": "588e121f3a56663cf9ae48c26b994a38d225614042321a3b5713f00077b99641"
+  },
+  "31_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:14:44.040677+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.474873734575729,
+        "previous_best_s": 5.025973889390927,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:14:44.554907+00:00",
+    "input_sha256": "97bb420e49f18140ec4d90f4bf1669a2c82cb4398f405e1dd7823514d294fc83"
+  },
+  "65_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:14:52.062156+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 9.00000000018,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:14:52.498216+00:00",
+    "input_sha256": "deba5d10db1ede59ff995dde90ee4ab09f07387f25cca0441c50577f81f5d665"
+  },
+  "66_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:15:00.006519+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 9.00000000018,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:15:00.323710+00:00",
+    "input_sha256": "1e5f02f25ad580165e8f13c5d5dc45afb8c0aad2c87fe8385307d2b5d93cc5ac"
+  },
+  "67_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:15:07.803214+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 9.00000000018,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:15:08.116611+00:00",
+    "input_sha256": "900d4e8fa9006ffae54e5fc802a53737bcbf031e1f0a464727e319d0064d690c"
+  },
+  "68_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:15:15.721999+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 9.00000000018,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:15:16.245304+00:00",
+    "input_sha256": "3f39e0797f741ac11ee22a0d9c00b008160bb1394e5af6881006dd4f64478f98"
+  },
+  "70_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:15:23.738810+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 9.00000000018,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:15:24.058064+00:00",
+    "input_sha256": "6342bc7f324d78949067aeb205211c8e54ea32c3f97fdcdcb0ea2d278085b375"
+  },
+  "71_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:15:31.548156+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 9.00000000018,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:15:31.871525+00:00",
+    "input_sha256": "9ee20f168fdd3aedba5330d0cdbd40ed52cfa6604515dcfad8db912072aecc71"
+  },
+  "72_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:15:39.467310+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 9.00000000018,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:15:39.881902+00:00",
+    "input_sha256": "fcb4f685c0e0ce5debeefa4af46f0186f69fe6f01acdbd0cc4fb0030aa302777"
+  },
+  "73_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:15:47.459697+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 9.00000000018,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:15:47.807308+00:00",
+    "input_sha256": "41f2655d2a67ce31ca48a9edf362caa3523c43520a21e845e1eb8d10c2d1068a"
+  },
+  "74_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:15:55.348685+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 9.00000000018,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:15:55.816845+00:00",
+    "input_sha256": "d9291b5d59e92f683a5aa3e1646151f8381b459f94430edfcf254514eade059f"
+  },
+  "75_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:16:03.369755+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 9.00000000018,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:16:03.839987+00:00",
+    "input_sha256": "d0d1ac755c185cce903440d3936eef52b256d6c904778611094ef51b11b2f341"
+  },
+  "76_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:16:11.551201+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 9.00000000018,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:16:11.960487+00:00",
+    "input_sha256": "9214b567a5d364f5ceb13ec096d0d0c9da35bad8932d7dff1994a910ae7160a5"
+  },
+  "79_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:16:19.464171+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 9.00000000018,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:16:19.797904+00:00",
+    "input_sha256": "4219ded41dc1a0250dab6b99cee64fe5c49602726a9f43fa8eb2e894b932453f"
+  },
+  "80_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:16:27.701825+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 9.00000000018,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:16:28.057931+00:00",
+    "input_sha256": "62878a67ebdbba19720f1317380d9dcd3638ddc86c44501bdb4ad7aced5df13b"
+  },
+  "82_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:16:35.677584+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 10.0000000002,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:16:36.129954+00:00",
+    "input_sha256": "562a59fbd7e9f99a7daafbf11d1fa85f64070ccb509258185f5e0f54a97c37b5"
+  },
+  "83_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:16:43.705236+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 10.0000000002,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:16:44.298696+00:00",
+    "input_sha256": "03b687aaba3ce132270670fad4c5ac73b2a11cfb27344b6398e7cc133cbf1e07"
+  },
+  "84_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:16:51.868407+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 10.0000000002,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:16:52.188245+00:00",
+    "input_sha256": "fdf765eced6ee35f659fc6e7548ffd566666a0d98f5f71a50e67a1c828e61cae"
+  },
+  "85_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:16:59.713753+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 10.0000000002,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:17:00.226628+00:00",
+    "input_sha256": "92c746df980e4c532d000425b154e641599a4ed3fe68518b723595b4df6d01b6"
+  },
+  "86_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:17:08.044188+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 10.0000000002,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:17:08.548153+00:00",
+    "input_sha256": "64b5d629324c8fa90b556f2afe1921da439261aad2f2742542de294a9cee1bd4"
+  },
+  "88_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:17:16.797770+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 10.0000000002,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:17:17.202037+00:00",
+    "input_sha256": "17c49fc25400954d61731980ae90de739dc823b855aecddda83f97b1dc27f758"
+  },
+  "89_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:17:24.822748+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 10.0000000002,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:17:25.139735+00:00",
+    "input_sha256": "e4174a532e688a7272d59c69cd6cd5c631e801e2dc1a3995c8254352ba2c1cd7"
+  },
+  "91_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:17:32.942182+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 10.0000000002,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:17:33.347707+00:00",
+    "input_sha256": "28ec166f8ab55a7f4eddf07be1e962624c861cec156367e4d28010002953233a"
+  },
+  "92_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:17:40.898438+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 10.0000000002,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:17:41.411367+00:00",
+    "input_sha256": "b57d5c20434f4a7fe9f186ade2334bcb5290c093255475ca7ba26221849b80c3"
+  },
+  "93_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:17:49.002303+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 10.0000000002,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:17:49.316540+00:00",
+    "input_sha256": "6cdc05ccd697eb0442a9e96ba82fccf8d77641ad6b2e372d867394300c91bdeb"
+  },
+  "95_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:17:56.965943+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 10.0000000002,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:17:57.467984+00:00",
+    "input_sha256": "2ffdd6b41d14299c404f8d2f3ab4b03a5238f955fdb0fa408ae3860c48b453e3"
+  },
+  "96_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:18:05.001701+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 10.0000000002,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:18:05.324798+00:00",
+    "input_sha256": "dcab63bc1cd9339c738f5c0efb04297afac15489fc02411ad866fd597d170949"
+  },
+  "97_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:18:13.105190+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 10.0000000002,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:18:13.583486+00:00",
+    "input_sha256": "07d1e8b2a8d7af94616149a1d3ae37d082dcc62c7d768f43743589ac9f9d857a"
+  },
+  "98_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:18:21.215385+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 10.0000000002,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:18:21.531880+00:00",
+    "input_sha256": "bf1a2641a8f6b380207319da1d1b77de4ed4a7b4838efdc895a9068168069f8e"
+  },
+  "99_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:18:29.106619+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 10.0000000002,
+        "previous_best_s": 16.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:18:29.624032+00:00",
+    "input_sha256": "ccb582ddbb691807abd5b23555b5616d1a87db83b0f70bdd9e96d8ceba127204"
+  },
+  "26_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:18:37.172120+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.00000000012,
+        "previous_best_s": 8.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:18:37.483209+00:00",
+    "input_sha256": "ea2f13698e7dc551cc5f95194aa228477e1751af8f58bf05817cb71e7fd09724"
+  },
+  "27_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:18:45.050837+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.00000000012,
+        "previous_best_s": 8.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:18:45.362901+00:00",
+    "input_sha256": "a45f2a890c2c8cd8bdc4b73dd13fab35b73439ebf007cbff70b9c5a90ce9de02"
+  },
+  "29_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:18:52.963877+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.00000000012,
+        "previous_best_s": 8.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:18:53.275121+00:00",
+    "input_sha256": "7f681637cdf1251527b7c7e67c10f3129568526474b8c51d8c7ec96ef818232c"
+  },
+  "30_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:19:00.755766+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.00000000012,
+        "previous_best_s": 8.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:19:01.094775+00:00",
+    "input_sha256": "1f5cff8629a00e8509d8e850be898a36be85ecaa1b9a90039cab10501cccc660"
+  },
+  "31_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:19:08.542239+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.00000000012,
+        "previous_best_s": 8.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:19:09.015616+00:00",
+    "input_sha256": "67d1b26b45801bea1cfbe530c55e9467b08e35d89af1c4b1f7da38ff65de7902"
+  },
+  "33_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:19:16.522500+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.00000000012,
+        "previous_best_s": 8.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:19:16.839876+00:00",
+    "input_sha256": "ab1c8035a974315d1c745cb618e3e41e927f37bcadd31039ae11363c43004d21"
+  },
+  "35_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:19:24.200192+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.00000000012,
+        "previous_best_s": 8.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:19:24.643909+00:00",
+    "input_sha256": "dbeb10b6720b609b70fc8deb8b7cc1669e9902038d8aa747a1f6b99e6bec8706"
+  },
+  "37_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:19:32.019216+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.1213203440906243,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:19:32.376314+00:00",
+    "input_sha256": "b9dd3ccce894476b72352ecf30109ce41c391410445d2c95b53953ce0dfa82b8"
+  },
+  "55_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:19:39.794527+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.1213203440906243,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:19:40.168750+00:00",
+    "input_sha256": "ae4975efee4253f9c28f5b1c51b0dc47433318dfd45e0e3b92c805380ebf3a17"
+  },
+  "26_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:19:47.562366+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.353553390995104,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:19:48.011321+00:00",
+    "input_sha256": "d6aaa549594f18030096a3240333997bfdc7f37192ae758b9a23f84cc4ef4e67"
+  },
+  "38_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:19:55.456961+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.207106781730208,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:19:55.772536+00:00",
+    "input_sha256": "4bf6850215b94b0b9f060b87cd747f2c84a17b27a28fa7f55234bfe3b1e062fa"
+  },
+  "56_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:20:03.251059+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.207106781730208,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Grid/rep-tile construction (Claude + grid.py)",
+    "verified_at": "2026-12-26T18:20:03.669423+00:00",
+    "input_sha256": "5f04533872c1ace2dd5082228e7990e83a22d1411dd078fb3a94f04bba82c01e"
+  },
+  "27_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:20:11.066410+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.414213562780416,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:20:11.792797+00:00",
+    "input_sha256": "5218dacb0ebdb6ab8bd3828f61db227601ca503f2d2252484c1d9162d7efc3c4"
+  },
+  "28_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:20:19.195430+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.414213562780416,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Grid/rep-tile construction (Claude + grid.py)",
+    "verified_at": "2026-12-26T18:20:19.513913+00:00",
+    "input_sha256": "6acc1af9d981ce1bd351e92cdd52fe295605cd3e4ecb5678008e2c348d81dde6"
+  },
+  "29_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:20:27.107427+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.414213562780416,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:20:27.447028+00:00",
+    "input_sha256": "79e750cb0a7a9a27feead8ba4bebc6880f800ff7c33c2092a1a7d8ccabe7a20f"
+  },
+  "30_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:20:34.770756+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.414213562780416,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:20:35.137038+00:00",
+    "input_sha256": "c6bd24435c53348e2e32086725eeb5c33746ff6b5ee5db76c8922a793f92d75c"
+  },
+  "65_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:20:42.541492+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.121320344260624,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:20:42.860185+00:00",
+    "input_sha256": "83e64e28d834ef14c7c0cc0698c47212e87a6ab7e5cc4f4805eed5db72ecaf2b"
+  },
+  "32_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:20:50.188780+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.474873734575729,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Grid/rep-tile construction (Claude + grid.py)",
+    "verified_at": "2026-12-26T18:20:50.555067+00:00",
+    "input_sha256": "92d5dd44adf6fc3cb0e95c7eb923bf5b00b9f341ad1fea3a2df7aea2f6c60dfc"
+  },
+  "39_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:20:57.964910+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.328427125310833,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:20:58.479223+00:00",
+    "input_sha256": "1756d218eabcf5eda620014d1e637efe74e5dd6261a609736f180ecb60a56211"
+  },
+  "57_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:21:05.948268+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.328427125310833,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:21:06.301611+00:00",
+    "input_sha256": "e9f4ddb36b847bd4857927288a2eb5873483cf163db15cd580681fc79adb91fc"
+  },
+  "33_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:21:13.632282+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.500000000425,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:21:14.011147+00:00",
+    "input_sha256": "54b16ee95e9f13e85e21e89b169a2bce91fb639ecff48ad2c20d2d4835161b92"
+  },
+  "66_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:21:21.471690+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.207106781900208,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:21:21.874264+00:00",
+    "input_sha256": "85c531fab2e862d7da57046791dce33aaeafde32cf65308f8a853b95bee4f768"
+  },
+  "98_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:21:29.461185+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.207106781900208,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:21:29.785627+00:00",
+    "input_sha256": "662107fa03201ba0a91f5d0ee2cd0f74b2e506959aa3ba31a1053d6b6105613c"
+  },
+  "33_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:21:37.107898+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.242640687841249,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:21:37.455207+00:00",
+    "input_sha256": "5f3037eca921649422ab2f3a0189e67554cc70d6f553c386e56f346fd4601c08"
+  },
+  "34_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:21:44.961908+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.242640687841249,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:21:45.275422+00:00",
+    "input_sha256": "c6808d83bf75b7a73e4f7950929046a1abcdd2ea302e67fd791abfdc5449ee62"
+  },
+  "67_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:21:52.774838+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.242640687841249,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:21:53.096798+00:00",
+    "input_sha256": "8d282d3524e48dd9396e9b80983ee62c88f4ed8c86842191bee72dfde9282226"
+  },
+  "68_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:22:00.479342+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.242640687841249,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:22:00.800040+00:00",
+    "input_sha256": "c0269387df0c959ff94bb02528dd86b719ed462ec619428f5ef8e50d3c38c2b3"
+  },
+  "69_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:22:08.519762+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.242640687841249,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:22:08.882473+00:00",
+    "input_sha256": "547c53c68dc67a13624c75f104c598fef2b610a0a482a07bf983c6bcab1bfc9d"
+  },
+  "70_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:22:16.321525+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.242640687841249,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:22:16.734781+00:00",
+    "input_sha256": "2a1d3387279df6a49c7e8eca1968baf37f524bd0f6aed1133064c40b070da11d"
+  },
+  "71_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:22:24.241002+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.242640687841249,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:22:24.559609+00:00",
+    "input_sha256": "1417c7b55487a208746a54b0138514648bd2341075080fec4a650ae0da3a93b1"
+  },
+  "99_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:22:32.028126+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.242640687841249,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Grid/rep-tile construction (Claude + grid.py)",
+    "verified_at": "2026-12-26T18:22:32.367989+00:00",
+    "input_sha256": "08d78f944d23aa9a1419f75850c68294f81b44e2bac6312168897bb3559321ff"
+  },
+  "100_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:22:39.976087+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.242640687841249,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:22:40.293318+00:00",
+    "input_sha256": "267d5fd879a5a817408c95e1ed974579373d39e31d2374809827fe63b0c809f7"
+  },
+  "40_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:22:47.638093+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.4142135629504162,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:22:48.096276+00:00",
+    "input_sha256": "3e0d8b41419a23bcc124c22117a009d6410d86ae3354e5b8e694191356fe0457"
+  },
+  "41_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:22:55.498214+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.4142135629504162,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:22:55.912571+00:00",
+    "input_sha256": "5c20423d05a426f27b7cbf2bbe62c988ed6c7689faa7e4a4aa57f2460a03ce03"
+  },
+  "43_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:23:03.417333+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.4142135629504162,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:23:03.733952+00:00",
+    "input_sha256": "fc42d91c9f6161ea6084cbca1c944ed48af2323c6dfa3e98e5bd793b55c0a25d"
+  },
+  "58_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:23:11.128760+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.4142135629504162,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Grid/rep-tile construction (Claude + grid.py)",
+    "verified_at": "2026-12-26T18:23:11.446488+00:00",
+    "input_sha256": "57eb67928834a25ee6463f40519d89ac9a132267c380738ab7b2a2d1d98d198d"
+  },
+  "59_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:23:18.811087+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.4142135629504162,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:23:19.149306+00:00",
+    "input_sha256": "ca197f42bcfd09f950f4bbb5fd34ed462dd815822e32d9be16af5215fa7e4e76"
+  },
+  "61_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:23:26.565483+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.4142135629504162,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:23:26.894449+00:00",
+    "input_sha256": "93635092f666e5bb80a165cd9cabca3c9d704392728248da33ab766ef3460202"
+  },
+  "62_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:23:34.431256+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.4142135629504162,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:23:34.985413+00:00",
+    "input_sha256": "1c101c832345251b6372934d69befcc8a13f5e47cd09999e14dd3755952ebfc9"
+  },
+  "63_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:23:42.495542+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.4142135629504162,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:23:42.823953+00:00",
+    "input_sha256": "b517016ca073561e8dba80c52d0d2a704dbbdef4aa50a10d70414a13e22b858f"
+  },
+  "51_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:23:50.205848+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 5.242640688011249,
+        "previous_best_s": 6.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:23:50.525241+00:00",
+    "input_sha256": "d8ff9b3251d7a73b6c91a2853c38e107837eeb3897991aeca7bfbd5c860f40d3"
+  },
+  "52_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:23:58.223146+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 5.242640688011249,
+        "previous_best_s": 6.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:23:58.543642+00:00",
+    "input_sha256": "7bd7b4ae1099488cac0b933cd9bc09614a3389cfceaf76f1dd71f2af55265587"
+  },
+  "54_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:24:05.954065+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 5.242640688011249,
+        "previous_best_s": 6.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:24:06.279357+00:00",
+    "input_sha256": "318dc1db27f7996e2da6ad7bd67f8060f68f81868c3706796de958896bbd4293"
+  },
+  "34_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:24:13.655730+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.6213203440056243,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:24:13.973502+00:00",
+    "input_sha256": "53502c375f28e1172936b6cec913deb9bb11fbc84ec888d4cfc917de59c94e05"
+  },
+  "37_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:24:21.387122+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 7.00000000014,
+        "previous_best_s": 8.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:24:21.848592+00:00",
+    "input_sha256": "536bec8f1c785ca88443edc5357a66254165c2e74af0dd1ea426e5241c13ebbe"
+  },
+  "38_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:24:29.288604+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 7.00000000014,
+        "previous_best_s": 8.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:24:29.708540+00:00",
+    "input_sha256": "e6eb748846df56a66fedc24f20c848db8f3244ab7babc4fa68527d2b8c4905b8"
+  },
+  "39_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:24:37.074250+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 7.00000000014,
+        "previous_best_s": 8.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:24:37.426414+00:00",
+    "input_sha256": "b767c96cf8e626d1e2fb81c018774e1c8aa3c01899c8c383f771bbe7a84d2e01"
+  },
+  "41_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:24:44.821129+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 7.00000000014,
+        "previous_best_s": 8.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:24:45.133311+00:00",
+    "input_sha256": "7362f7a90c4436e9d46597b424f6d6ddfb33d4f7ce77efff098d98b35a22a77f"
+  },
+  "42_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:24:52.629562+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 7.00000000014,
+        "previous_best_s": 8.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:24:52.941513+00:00",
+    "input_sha256": "d8c5224724ca4f7853927ae1686910fa2b92fbb9ed9dedf7bf3690e3db813bca"
+  },
+  "44_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:25:00.445869+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 7.00000000014,
+        "previous_best_s": 8.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:25:00.760314+00:00",
+    "input_sha256": "497d556bf68a95ec8e9ddeeea7927776b697a0b9a5e92ac4656a95a79d387d3c"
+  },
+  "45_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:25:08.163462+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 7.00000000014,
+        "previous_best_s": 8.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:25:08.477623+00:00",
+    "input_sha256": "38a15ab97e0e343a7e211574f0dd1c247216816d7ce3641c7e1186ee0dcb3bca"
+  },
+  "46_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:25:15.890290+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 7.00000000014,
+        "previous_best_s": 8.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:25:16.204066+00:00",
+    "input_sha256": "cb7cefb1e23f7e6c685ed24661aaee955c23bf1ea7a9f03fbf873d45969bad3a"
+  },
+  "47_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:25:23.789420+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 7.00000000014,
+        "previous_best_s": 8.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:25:24.210293+00:00",
+    "input_sha256": "e411a4e2f24940cd5633ab4e949224447886beb182a51e532668a296bbf355ec"
+  },
+  "48_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:25:31.610416+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 7.00000000014,
+        "previous_best_s": 8.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:25:31.951979+00:00",
+    "input_sha256": "b3f6b96fc577604bb9b3708f226690ae19ddd3cccdb561976e86d860a75916e7"
+  },
+  "44_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:25:39.314310+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.500000000595,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:25:39.634162+00:00",
+    "input_sha256": "40d19df75c5821fbf3d94138108a03b577eef1581b1e452411be7d42b6df5680"
+  },
+  "45_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:25:47.019385+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.500000000595,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:25:47.449572+00:00",
+    "input_sha256": "046116f34c27075670949372d7a62bb3b3969c3dc1567d1f73ae08a297a1ca1c"
+  },
+  "46_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:25:54.815777+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.500000000595,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:25:55.133985+00:00",
+    "input_sha256": "e7bc0388bec440885afed0f6e73cb2a38baa31082b155030ab56595c898ab703"
+  },
+  "64_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:26:02.556743+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.500000000595,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:26:02.882519+00:00",
+    "input_sha256": "a68b2f7ea3b4cc86d1aa5a5464df5d291d0a8441445b2b1c5b867f658eaab1af"
+  },
+  "65_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:26:10.360193+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.500000000595,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Grid/rep-tile construction (Claude + grid.py)",
+    "verified_at": "2026-12-26T18:26:10.699722+00:00",
+    "input_sha256": "f3fe5a9f70ef16fc37d8d6e065a53da5f1d026e1f3b607c258f25949917071a5"
+  },
+  "66_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:26:18.090989+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.500000000595,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:26:18.410470+00:00",
+    "input_sha256": "fde8786a531bb76db375adc1eda4a9add7e5ddf62f0bd38fffacac3d2029237f"
+  },
+  "73_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:26:25.764214+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.3890872972711445,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:26:26.106134+00:00",
+    "input_sha256": "edf8d29f1990fbee49f384f466b49e3576956ef0d990c9e3a551fd3ef07e1da3"
+  },
+  "37_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:26:33.614625+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.414213563120416,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:26:34.020940+00:00",
+    "input_sha256": "44f8884b0cce7528a07f17c6239068aca7832bb5fdf571b37ab45e6ba2cfc3f4"
+  },
+  "74_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:26:41.464212+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.414213563120416,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:26:41.777807+00:00",
+    "input_sha256": "1080a0b901d8aafe81568cc5e62c12291b932ca3c051c3aaeaa85a5b606bbcc6"
+  },
+  "75_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:26:49.165985+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.414213563120416,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:26:49.553022+00:00",
+    "input_sha256": "358a1dbcf6accba24bb36b25eae5996ceb4a0606149f46d05320134415e0ee35"
+  },
+  "76_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:26:57.052311+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.414213563120416,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:26:57.365250+00:00",
+    "input_sha256": "a6a129426201b3d0cb71c15978d799105a87d6e8e0533b2eeb744c9f71d760c7"
+  },
+  "49_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:27:04.920112+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.535533906531041,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:27:05.273779+00:00",
+    "input_sha256": "da6698ec89b0923ec11bc4918c3386b3cdfac4e5b1f46fc973361e4dadc14c16"
+  },
+  "67_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:27:12.925124+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.535533906531041,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:27:13.308466+00:00",
+    "input_sha256": "06fd094f95a479169861432817324c1b31269d4a9d093e0b6665947a1a15455f"
+  },
+  "68_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:27:20.664583+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.535533906531041,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:27:21.021917+00:00",
+    "input_sha256": "3e6871c42c6d80edc9d270602d7b929c46c6d7fd85124431205d130ec4e43c8b"
+  },
+  "69_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:27:28.428237+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.535533906531041,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:27:28.751774+00:00",
+    "input_sha256": "3024e149b8af27ffc6f62d71ac4140ebf24b09d31b25263bab3d5837cf6ab642"
+  },
+  "70_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:27:36.134254+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.535533906531041,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:27:36.450386+00:00",
+    "input_sha256": "c195b2ccd49a8a0f20808fe0729705dc8e5a8daaa9a542b59c40040579a17ef3"
+  },
+  "71_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:27:43.850983+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.535533906531041,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:27:44.171930+00:00",
+    "input_sha256": "9901eba52a77ffc5e46082394f1a50ce6bc708e22bed5d4102d3a0c7ced73c9d"
+  },
+  "72_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:27:51.561443+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.535533906531041,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:27:51.876378+00:00",
+    "input_sha256": "8677468ec3f4be62dc6eeac7a0a03dce6ae20fc36e79b672818f5d32f248c050"
+  },
+  "78_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:27:59.327478+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 9.00000000018,
+        "previous_best_s": 10.145660370118199,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:27:59.778993+00:00",
+    "input_sha256": "f112ea766e6773283b110ff0e70b20e31ff02e4d0ee857ab70710d356c6896af"
+  },
+  "34_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:28:07.424463+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.00000000012,
+        "previous_best_s": 6.754088113476816,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:28:07.894750+00:00",
+    "input_sha256": "d43f01b3f7fda841825db20a6eff77382472b7cbd28d7d0a41385abfdcede59c"
+  },
+  "75_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:28:15.308513+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.242640688181249,
+        "previous_best_s": 6.999999999999999,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:28:15.729589+00:00",
+    "input_sha256": "cac6cf25f903ce4b8838116cd8687148c527e6ed29e1bc0eba95918fc9a42552"
+  },
+  "76_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:28:23.203264+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.242640688181249,
+        "previous_best_s": 6.999999999999999,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:28:23.522639+00:00",
+    "input_sha256": "42236a97e20c08a05117e22c68c8e35edd834fc3aec8d213565b33cb13429bd1"
+  },
+  "77_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:28:31.041901+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 9.00000000018,
+        "previous_best_s": 10.088825265731654,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:28:31.356126+00:00",
+    "input_sha256": "f4c64a4c9d17bc2f255481a95d84e0e1b1733dba00b4007921a4a68f055c218d"
+  },
+  "59_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:28:38.841971+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 8.00000000016,
+        "previous_best_s": 8.957694674259928,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:28:39.266482+00:00",
+    "input_sha256": "e386f099a199c98d69267957be01ad02084f01c7d2b3434fc1f98b1e93d08cc4"
+  },
+  "77_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:28:46.722787+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.5000000007650005,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:28:47.085926+00:00",
+    "input_sha256": "0f812cf8e2e7a206ee9980d6a202b79c9ffc8371afc7d8d8c03d26b6af760397"
+  },
+  "78_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:28:54.433565+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.5000000007650005,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:28:54.791146+00:00",
+    "input_sha256": "e829e6f6a163bcf8ac8cd06686ce0e2109e7ca55a82053e2d43aa001aa6d63f9"
+  },
+  "55_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:29:02.295645+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 5.414213563290416,
+        "previous_best_s": 6.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:29:02.646510+00:00",
+    "input_sha256": "ae0f7ff2ec687897a08c123890a5351824bb08eaa54a77b4ac8796719a7c41aa"
+  },
+  "26_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:29:10.007542+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.707106781645208,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:29:10.418721+00:00",
+    "input_sha256": "289d62ca8f10ad5cfe2703f07277f7a16eea6a1a5b5b7ab895b6e0c037d0135d"
+  },
+  "35_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:29:17.768122+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.707106781645208,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:29:18.083870+00:00",
+    "input_sha256": "4e5b4f172b5d2f6584054fe367d7f7176c1fd1649c46f4a26e3e37993da92bbf"
+  },
+  "36_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:29:25.574705+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.707106781645208,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:29:25.888517+00:00",
+    "input_sha256": "e462afda266eb5af8edb0b4d6eabcf9ca3d3f39689fe7638ecf6be3789e20749"
+  },
+  "37_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:29:33.249870+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.707106781645208,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:29:33.568277+00:00",
+    "input_sha256": "07a1186eb6235c95d62693fc376c6469580320ab4f9a29ac5da0d772f311cd7e"
+  },
+  "79_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:29:40.955382+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.535533906701041,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:29:41.273547+00:00",
+    "input_sha256": "ee340b6efdfd14d5ac4f94230d5352eced514bd752d491c8eff028dbf17ad7bf"
+  },
+  "78_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:29:48.768498+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.363961031761873,
+        "previous_best_s": 6.999999999999999,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:29:49.087946+00:00",
+    "input_sha256": "aadd853b8bf091869fcbad27686de0ebddc16cedc136ba54940e39356ec8a957"
+  },
+  "79_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:29:56.591986+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.363961031761873,
+        "previous_best_s": 6.999999999999999,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:29:56.907548+00:00",
+    "input_sha256": "66d1e25d0425a1b5aaad7de46d2ab34466c74e7cc5620e52e66b7becd510675f"
+  },
+  "80_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:30:04.289591+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.414213563460416,
+        "previous_best_s": 6.999999999999999,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:30:04.632278+00:00",
+    "input_sha256": "bf2ca4081800e7b2547b1640afc53a477b34100097625107dde0694c357d47c1"
+  },
+  "99_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:30:12.102146+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 7.071067813072082,
+        "previous_best_s": 7.6834703060416105,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:30:12.422622+00:00",
+    "input_sha256": "c28c32790c156dbce4a1271aac3d589c7f24204ef69453483042b812db04ac8f"
+  },
+  "32_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:30:19.859454+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.00000000012,
+        "previous_best_s": 6.507020475558915,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:30:20.237624+00:00",
+    "input_sha256": "fca1e438bfa87a7ef9c332d9e48b74452e3039042a746a0cccb932620c7ec76e"
+  },
+  "38_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:30:27.625630+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.414213563120416,
+        "previous_best_s": 4.780845989108204,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:30:27.942821+00:00",
+    "input_sha256": "677e83c25027e41ce665c14205b4695ada495a82f25b1eba40930b2b8b0f781b"
+  },
+  "50_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:30:35.340466+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.707106781815208,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:30:35.660428+00:00",
+    "input_sha256": "6ebc77212e86e14ae4bb844a5adbf39779add7c05e89126c6f5a543224181666"
+  },
+  "51_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:30:43.148630+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.707106781815208,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:30:43.464281+00:00",
+    "input_sha256": "4b798c547b7658b1c4e2694138ce1f6a41d9c1dfb2058eaa9be2adaf87ab41a7"
+  },
+  "52_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:30:51.186738+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.707106781815208,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:30:51.539965+00:00",
+    "input_sha256": "7e4f59580a9bbed9fe477efbc0fc806e653f8893a333b79ae1e249c8fcffa452"
+  },
+  "53_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:30:58.898002+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.707106781815208,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:30:59.213055+00:00",
+    "input_sha256": "b57335ebceaba06d444b2bf29bc3bd5b2c3ad0444c5ac177889bde11d67281f7"
+  },
+  "73_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:31:06.655531+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.707106781815208,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:31:07.029177+00:00",
+    "input_sha256": "40ee83deee0e2ad6c356a5947333dd90a3bbcb55164ee19cd8a941a1ee7ddfcc"
+  },
+  "74_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:31:14.425251+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.707106781815208,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:31:14.754463+00:00",
+    "input_sha256": "b91ae92a409a3cfac83cf3c37ba4cb0bab17dc1cfa0a3091e7ab7336b859b358"
+  },
+  "75_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:31:22.146334+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.707106781815208,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:31:22.463035+00:00",
+    "input_sha256": "6734f74b4b58505dcb7ce3cec3bb821e4b5a40dfd7d6a0d413d31718052ffbed"
+  },
+  "76_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:31:29.857772+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.707106781815208,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:31:30.180181+00:00",
+    "input_sha256": "22d17f69a67e5ec2f3f5d162b14cc5cf0a863802fac4f27f0ee56a6812e87589"
+  },
+  "77_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:31:38.105224+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.707106781815208,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Grid/rep-tile construction (Claude + grid.py)",
+    "verified_at": "2026-12-26T18:31:38.771665+00:00",
+    "input_sha256": "dddf4c4eeaab3cc69b60b35c9764fc5fd24ccfd30e258f6d91c3f3e98f626f0b"
+  },
+  "78_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:31:46.236629+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.707106781815208,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:31:46.673162+00:00",
+    "input_sha256": "2be08659238b48e618844ad8d91fa9714b9f7af7574c19b01da002c1d6901252"
+  },
+  "43_L_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:31:54.031487+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 7.00000000014,
+        "previous_best_s": 7.533324603749124,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent integer-grid L-triomino exact cover of a larger L, subset selected for this count. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:31:54.368420+00:00",
+    "input_sha256": "b58a3ca2b59d747d1d7fb1947b69bd1cc1e45303539c1e6e68411b208f184d4e"
+  },
+  "81_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:32:01.780523+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.535533907041041,
+        "previous_best_s": 6.999999999999999,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:32:02.100965+00:00",
+    "input_sha256": "514e42f99143273203ef9b6941839d3f7e6e7487e651d026c2436b8baf7e132d"
+  },
+  "53_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:32:09.924694+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 5.242640688011249,
+        "previous_best_s": 5.607068217341871,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:32:10.353083+00:00",
+    "input_sha256": "703d46964b51c406b57d9ac76dbf844881d31e2e86c447980ed01c7e08fda352"
+  },
+  "35_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:32:17.713151+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.242640687841249,
+        "previous_best_s": 4.53629902317155,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:32:18.030082+00:00",
+    "input_sha256": "fb66c9580b14cedefbcdcc6bac80a7d8f6b870e12c30f3bb8e16a8b4c8fcaaff"
+  },
+  "77_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:32:25.495449+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.363961031761873,
+        "previous_best_s": 6.79152240832658,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:32:25.815915+00:00",
+    "input_sha256": "df6001261ca2c7081ddab01f6542fe5ecefc94b0417008d22225a6ed9351516c"
+  },
+  "48_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:32:33.234316+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.535533906531041,
+        "previous_best_s": 3.7709841502608574,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:32:33.554872+00:00",
+    "input_sha256": "c60a1f4bccc869708bedbca19efc8c8ae01d84a4b74bd4702edc1fd8f50ee8cf"
+  },
+  "56_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:32:40.920163+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 5.414213563290416,
+        "previous_best_s": 5.758231726449174,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:32:41.235125+00:00",
+    "input_sha256": "4b76986bb0f89db335b382e431abd3dcf79c2edbde9673bbb1d43a56f7dc92c2"
+  },
+  "74_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:32:48.616906+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.242640688181249,
+        "previous_best_s": 6.631223345739114,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:32:48.935123+00:00",
+    "input_sha256": "93d7fc63c54739e7fbdbb8e62c3d1c97755ade8d5fd8d6493a7812f1690f8cba"
+  },
+  "39_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:32:57.528335+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.707106781990208,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:32:57.920159+00:00",
+    "input_sha256": "0fde6738bac9dcb92251417ad3b3e752b72011fb98983151ca9668cfb5d2e512"
+  },
+  "40_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:33:05.434206+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.707106781990208,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:33:05.770565+00:00",
+    "input_sha256": "15e95c6b735cf07fb38f8cdb3904ca64979cd9a292c2c886b4b1573e297fbc13"
+  },
+  "41_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:33:13.246414+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.707106781990208,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:33:13.604832+00:00",
+    "input_sha256": "329d72eebb778d7b5dc9e59ea769e138cb6e48b212793edeea7f91259c2a7963"
+  },
+  "82_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:33:21.129086+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.707106781985208,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:33:21.446255+00:00",
+    "input_sha256": "7546300a3765d3e67a5ac1745a13e264e5627df130cf38394a7cda5af312e2ee"
+  },
+  "84_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:33:28.877544+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.707106781985208,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:33:29.289642+00:00",
+    "input_sha256": "d24937f849f296afc33f3773ec3bce166fb3b6c25088962705fc0ff22dd50f0d"
+  },
+  "85_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:33:36.870007+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.707106781985208,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Grid/rep-tile construction (Claude + grid.py)",
+    "verified_at": "2026-12-26T18:33:37.201719+00:00",
+    "input_sha256": "b24cf413bca8d4d39c62bf130d13f3e455f7caca022ae09db6e12f1ac17217fb"
+  },
+  "86_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:33:44.714331+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.707106781985208,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:33:45.123681+00:00",
+    "input_sha256": "e4018a50e7634ce777b092d04c8ec33669c71bc623f0925a797a5cd3d54003f9"
+  },
+  "57_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:33:52.497204+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 5.656854250451666,
+        "previous_best_s": 6.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:33:52.814008+00:00",
+    "input_sha256": "9dbbec223fae877ada7313cc8222b28d2675aeea1520098be4c75865a1f6b7bd"
+  },
+  "58_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:34:00.239384+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 5.656854250451666,
+        "previous_best_s": 6.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:34:00.549471+00:00",
+    "input_sha256": "7c0751f1f303f4bf79f24fbdc57c7d8c78a62a9da952720656301ef3043b57e0"
+  },
+  "61_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:34:07.900445+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 5.656854250451666,
+        "previous_best_s": 6.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Grid/rep-tile construction (Claude + grid.py)",
+    "verified_at": "2026-12-26T18:34:08.355827+00:00",
+    "input_sha256": "1598b46c28a19b385c0a70cad92b9edc972b5b104470e641aad7fb2adbfba1fa"
+  },
+  "62_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:34:15.871590+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 5.656854250451666,
+        "previous_best_s": 6.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Grid/rep-tile construction (Claude + grid.py)",
+    "verified_at": "2026-12-26T18:34:16.205658+00:00",
+    "input_sha256": "18ff66c6670d22454b056a0e721c5572cf62bdda5571bfca684e3ec69e5ff171"
+  },
+  "63_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:34:23.605626+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 5.656854250451666,
+        "previous_best_s": 6.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:34:23.929472+00:00",
+    "input_sha256": "8b93ca76d3c7245d8f92f3e3b27301d7b051e0cda110cd8af4293d3740746ac2"
+  },
+  "27_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:34:31.286474+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.828427125225833,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:34:31.604828+00:00",
+    "input_sha256": "8b0aa7fd83363bb2610d9aa9ea2a03ad8c629e652b40cd17fe07461d35e45f2b"
+  },
+  "29_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:34:39.565318+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.828427125225833,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:34:39.932064+00:00",
+    "input_sha256": "7a8a49d2917f8d703c91cde24afc81b07f09994b033658c6767ec75fd9081976"
+  },
+  "30_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:34:47.332954+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.828427125225833,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:34:47.648703+00:00",
+    "input_sha256": "c8a5c399acbd355080166f4fb03e9452da68c4b7b2f444a774294c6ad5680ff6"
+  },
+  "31_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:34:55.146515+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.828427125225833,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Grid/rep-tile construction (Claude + grid.py)",
+    "verified_at": "2026-12-26T18:34:55.561458+00:00",
+    "input_sha256": "d4ec74a6111a4d42f5fb39170c70e536431c2f497ef7318bd0d25efa390d0b77"
+  },
+  "38_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:35:02.970621+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.828427125225833,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:35:03.373324+00:00",
+    "input_sha256": "35ca5a4eb219015590691ab81d6adbfce9bfef2b4dd37eba62a81e19a315749b"
+  },
+  "39_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:35:10.727300+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.828427125225833,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:35:11.044043+00:00",
+    "input_sha256": "669f45282dc662e1de8afbcd8e546983483673bc01ad03d86b402b83d44506b8"
+  },
+  "40_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:35:18.435167+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.828427125225833,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:35:19.097194+00:00",
+    "input_sha256": "1df3c8c7f70800bb75004dacda0a476c8a5e8393ca475a9955f0b147d4601b13"
+  },
+  "41_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:35:26.497171+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.828427125225833,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:35:26.812855+00:00",
+    "input_sha256": "485b41e274a3ac7787dda12c8a47faefa1efda45ab595434cd19167d65665377"
+  },
+  "42_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:35:34.315654+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.828427125225833,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:35:34.638012+00:00",
+    "input_sha256": "e99eaa28414301df52e18fab39b6d6f9b19f11a06363913944985cff3bcfe4ea"
+  },
+  "43_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:35:42.144390+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.828427125225833,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:35:42.477204+00:00",
+    "input_sha256": "391730167ca14fd5e4394a0c3e6375126ef461e1b7f6816ae509eefa1f3038d1"
+  },
+  "44_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:35:49.902177+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.828427125225833,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:35:50.223557+00:00",
+    "input_sha256": "2a6cf9c0466f60591ad6a17fa49aa52518556fbe3532c0aab718ecd946a4bffd"
+  },
+  "45_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:35:57.650593+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.828427125225833,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Grid/rep-tile construction (Claude + grid.py)",
+    "verified_at": "2026-12-26T18:35:57.971673+00:00",
+    "input_sha256": "e872d7b312e70e349e5a45af2065d1c341983fb4e6423a94d81406e7ac45ec82"
+  },
+  "46_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:36:05.471514+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.828427125225833,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Grid/rep-tile construction (Claude + grid.py)",
+    "verified_at": "2026-12-26T18:36:05.795196+00:00",
+    "input_sha256": "616810048c6d60fdce5ba192c15ed5edfa1928e0ffe882365cfb0ecaf37a2785"
+  },
+  "47_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:36:13.287647+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.828427125225833,
+        "previous_best_s": 3.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:36:13.620179+00:00",
+    "input_sha256": "5168c0ef97292a953070f8c9571a631c2baed6c22bfd0875e39286af0daa4366"
+  },
+  "60_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:36:21.067941+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 5.656854250451666,
+        "previous_best_s": 5.9978012387737945,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:36:21.384263+00:00",
+    "input_sha256": "eee4a1b0c14de3e0fafb01d65f6fa17883d4f177e0229a939884828d28023d7f"
+  },
+  "80_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:36:28.761591+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.596194078496353,
+        "previous_best_s": 4.872227150538728,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:36:29.079195+00:00",
+    "input_sha256": "274661b26ded9c82341747b5ca3f914656d4acc4710a9b8368482d227b7718c8"
+  },
+  "73_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:36:36.458023+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.242640688181249,
+        "previous_best_s": 6.605926151231075,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:36:36.828497+00:00",
+    "input_sha256": "fd9ae7cf0436e3303c90808e119de9fd47ad8c9bf905251f6c5e089d4f467749"
+  },
+  "47_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:36:44.371707+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.535533906531041,
+        "previous_best_s": 3.735054385728947,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:36:44.689127+00:00",
+    "input_sha256": "6cf7933fbacb1d8f3edb54fca444a1e6ab7cc3d26264e9a9474b332a53f424e9"
+  },
+  "82_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:36:52.067633+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.656854250621666,
+        "previous_best_s": 6.999999999999999,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:36:52.398343+00:00",
+    "input_sha256": "88100c07405a91d2ee57134be48e792532018e91267480ee5e268a6fdf88c9db"
+  },
+  "83_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:36:59.832120+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.656854250621666,
+        "previous_best_s": 6.999999999999999,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:37:00.168602+00:00",
+    "input_sha256": "a30b9c72387946e983768d2491ed03be25c5369b7fe3f496211344704f56da7c"
+  },
+  "84_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:37:07.539067+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.656854250621666,
+        "previous_best_s": 6.999999999999999,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:37:07.883852+00:00",
+    "input_sha256": "f8face6b4fb250723a2295eebc323cd9f7255d27fdac9458c6f70fe5adc92e6b"
+  },
+  "85_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:37:15.468269+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.656854250621666,
+        "previous_best_s": 6.999999999999999,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:37:15.799308+00:00",
+    "input_sha256": "b7d904c405b39cd57b579cfb18fcb8d3136dbef0db530a05dd2c62443814d598"
+  },
+  "86_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:37:23.233646+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.656854250621666,
+        "previous_best_s": 6.999999999999999,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:37:23.616006+00:00",
+    "input_sha256": "e392501462eaa0261cb4c35849408591fc3ba806e73a610c6eaffff66d4e03d1"
+  },
+  "83_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:37:31.195325+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.707106781985208,
+        "previous_best_s": 4.947529940284244,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:37:31.530959+00:00",
+    "input_sha256": "c7cdf92f296e34202b5b337f46a73525f9af5d0e8635b9c9739a709c0c8ef739"
+  },
+  "54_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:37:38.891879+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.828427125395833,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:37:39.208199+00:00",
+    "input_sha256": "4becfc708fa60ee3b8c6008e1c805c5cd3f3b2ab54e3ef8df525031dec1e380b"
+  },
+  "55_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:37:46.647649+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.828427125395833,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:37:46.967664+00:00",
+    "input_sha256": "14e278cc3ffbaf077ddbb33887aa90b62e1648dd9fa2acadc0e6072d73924d12"
+  },
+  "79_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:37:54.357627+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.828427125395833,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:37:54.672824+00:00",
+    "input_sha256": "7e9b214a1c077679163a66b8b1dc52102d6f4c4b35bf791283055c4fe9f5104a"
+  },
+  "80_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:38:02.055192+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.828427125395833,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Grid/rep-tile construction (Claude + grid.py)",
+    "verified_at": "2026-12-26T18:38:02.374357+00:00",
+    "input_sha256": "e2fca0a479805086101fc76358a5f2d9259e5e622c9b3e7cfb6651f9a64d5498"
+  },
+  "81_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:38:09.785456+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.828427125395833,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Grid/rep-tile construction (Claude + grid.py)",
+    "verified_at": "2026-12-26T18:38:10.102457+00:00",
+    "input_sha256": "3a25fa6b88fc228e8d658c1311784e6af4705ac45cd90aa46b57c3ce5ce8a70e"
+  },
+  "59_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:38:17.478044+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 5.656854250451666,
+        "previous_best_s": 5.909006346465164,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:38:17.793800+00:00",
+    "input_sha256": "d47244b3a6af45392afd13b2a5febef3a00bf21b7212ea4ff69b0dd2fd12c828"
+  },
+  "87_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:38:25.175668+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.707106782330208,
+        "previous_best_s": 6.999999999999999,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:38:25.522981+00:00",
+    "input_sha256": "ee3ea5c7a69ae84f5627f3074bf8563e85cbd982f7f2f554a77c75ee89afa79d"
+  },
+  "42_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:38:32.916356+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.828427125570832,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Grid/rep-tile construction (Claude + grid.py)",
+    "verified_at": "2026-12-26T18:38:33.229867+00:00",
+    "input_sha256": "f0b1a1b0ac4a638c8d75f59f739f2447cc5ddd2a5e21e6de59cf2a6d8dba34e1"
+  },
+  "87_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:38:40.619310+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.828427125565832,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:38:40.936188+00:00",
+    "input_sha256": "4b34b1e96f244958cbd730a8ca4eb1f6455caaab82a2659aec35c86d3a13d94a"
+  },
+  "88_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:38:48.363638+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.828427125565832,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:38:48.681257+00:00",
+    "input_sha256": "2d39ca2fdff76defda695e57ac7a1be22292a8814f8d07d04c73f724cfcca0bf"
+  },
+  "42_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:38:56.020292+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.4142135629504162,
+        "previous_best_s": 3.5318910215408272,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:38:56.339835+00:00",
+    "input_sha256": "106bde988f7837b21f9fe904cf3f505c1f6726815651e9537816c6df4d9a432b"
+  },
+  "89_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:39:03.756306+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.853553391420104,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:39:04.084069+00:00",
+    "input_sha256": "afcceb34b428b63ca12c06a412b29bdb0c96e2a923d9de19fac017793231c385"
+  },
+  "65_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:39:11.521026+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 5.828427125740832,
+        "previous_best_s": 6.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Grid/rep-tile construction (Claude + grid.py)",
+    "verified_at": "2026-12-26T18:39:11.879865+00:00",
+    "input_sha256": "b7bbc7387ec2734458117d3699513da9124a2947803395b9b9d0cda2cb6bcd83"
+  },
+  "66_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:39:19.255734+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 5.828427125740832,
+        "previous_best_s": 6.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:39:19.574446+00:00",
+    "input_sha256": "7b8b0f093193b0c3c55bfc71ee8d804b0a02151ef2ee634108bb4e6751c41aac"
+  },
+  "26_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:39:27.005689+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.828427125400833,
+        "previous_best_s": 3.9406113113633334,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:39:27.325769+00:00",
+    "input_sha256": "02ecd2ca9065a65df7fe593ae9a6b11f159d6165ebb1b9baafb886a93d2643c0"
+  },
+  "56_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:39:34.707893+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.889087297186145,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:39:35.020849+00:00",
+    "input_sha256": "5354a8a5ecdfdb2a397c873d2a68af76ff17dee39424c5aa2150130ffbe7e5f0"
+  },
+  "57_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:39:42.431068+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.889087297186145,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:39:42.748489+00:00",
+    "input_sha256": "73740ad5acf61c5f7faa944efbfe56b08b7520beac9b8b277741ecd33531add3"
+  },
+  "58_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:39:50.119498+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.889087297186145,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:39:50.436959+00:00",
+    "input_sha256": "ad0a0585ce574b6ce6895dd722f0097e7c9accc243d548c4880914f7e940b74c"
+  },
+  "82_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:39:57.827095+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.889087297186145,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Grid/rep-tile construction (Claude + grid.py)",
+    "verified_at": "2026-12-26T18:39:58.145096+00:00",
+    "input_sha256": "65fdabcac6cb54a462ff617521da2af4530f13a4ad43c3f1c6dcad3f84e50090"
+  },
+  "83_TAN_in_L": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:40:05.525083+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 3.889087297186145,
+        "previous_best_s": 4.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:40:05.972823+00:00",
+    "input_sha256": "b6c71cd40f9f0ddbc5f2a514a2444912d3e22dae25bfbaa628faab619c6e5e80"
+  },
+  "28_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:40:13.373828+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 2.828427125225833,
+        "previous_best_s": 2.8830263195306105,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "Catalog Extended Range",
+    "verified_at": "2026-12-26T18:40:13.786212+00:00",
+    "input_sha256": "5217faa382a949709422ade71297014e7470ffba668846fe705fa22cf8a68c6e"
+  },
+  "43_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:40:21.121246+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.949747469151458,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:40:21.495408+00:00",
+    "input_sha256": "9500bcf936188cb95b3f5d94f162523f15fe8b5b7533045ca3949453761f6cfe"
+  },
+  "44_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:40:28.866413+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.949747469151458,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:40:29.179193+00:00",
+    "input_sha256": "90aad72f26e315d9485e60fa61e23844a631915c661e9016152902918f30be64"
+  },
+  "45_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:40:36.824588+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.949747469151458,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:40:37.139604+00:00",
+    "input_sha256": "ef45b4733caa054f71343a62d870ac892cba33ca40a7488f70b5c17713130a12"
+  },
+  "46_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:40:44.595960+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.949747469151458,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:40:44.914416+00:00",
+    "input_sha256": "4b11dbc0524deb92ff3a7c80c2caae66bb0264c72d450b061847c0b8b10ec587"
+  },
+  "47_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:40:52.257096+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.949747469151458,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:40:52.600096+00:00",
+    "input_sha256": "e0605f213e1520e2d407e72810fe5cbc1de2a8860330339f34c6de9d23f716f7"
+  },
+  "91_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:40:59.979266+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.949747469146457,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:41:00.372308+00:00",
+    "input_sha256": "9e2668baa23969645d2fbf0910a43f0036eebaa5a7fd0316d6bfb5c4a68ae512"
+  },
+  "92_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:41:07.775281+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.949747469146457,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:41:08.096413+00:00",
+    "input_sha256": "9b78749a35603a864cee661298c9ec96c0a87d7b699e2c9272e66825a3d75d46"
+  },
+  "93_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:41:15.594032+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.949747469146457,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:41:15.995730+00:00",
+    "input_sha256": "b9edebc5c4ee94a24ae39e4f4bdf761937e9422cab90740ab4a9684ebdde6628"
+  },
+  "94_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:41:23.371874+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.949747469146457,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:41:23.687427+00:00",
+    "input_sha256": "56657cc3d0819151dfbf351bee435afe6a68397b622b18283c9208de2006fd90"
+  },
+  "97_TAN_in_DOMINO": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:41:31.117539+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 4.949747469146457,
+        "previous_best_s": 5.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:41:31.447691+00:00",
+    "input_sha256": "26ce0b82c87e1d3f5e59df9f794575c1ffd314ddf0ae7530e923f68ca85e7fcf"
+  },
+  "67_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:41:38.826316+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 5.949747469321458,
+        "previous_best_s": 6.0,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:41:39.139847+00:00",
+    "input_sha256": "0442cb34e8101f09c1d7b00b6d521243f105f063e0f11b778573034ad7c5f808"
+  },
+  "89_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:41:46.546737+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.949747469491458,
+        "previous_best_s": 6.999999999999999,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:41:46.862346+00:00",
+    "input_sha256": "15489d065ca5857ef8433e1e33f435683650e3356475a7ba910a1d5fb217af0e"
+  },
+  "91_TAN_in_4": {
+    "response": {
+      "http": 200,
+      "utc": "2026-12-26T18:41:54.243714+00:00",
+      "result": {
+        "status": "accepted",
+        "verified": true,
+        "is_new_record": true,
+        "backfilled_geometry": false,
+        "metric_s": 6.949747469491458,
+        "previous_best_s": 6.999999999999999,
+        "source_note": "guo | ai_model=OpenAI GPT-6.3 Astra, ai_harness=OpenAI Codex. Independent dynamic program over rectangular cuts, combining square dissections and alternating hypotenuse strips. No optimality claim.",
+        "source_url": null,
+        "message": "New improved bound registered and verified."
+      }
+    },
+    "original_note": "grid.py baseline (Claude)",
+    "verified_at": "2026-12-26T18:41:54.573225+00:00",
+    "input_sha256": "05a91b1a227e0e9f2546ceac58b4afc13a9944454426f975c088a13af189467f"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "leaderboard_id": 20763,
+  "competition_id": 18592,
+  "phase_id": 31367,
+  "task_id": 37063,
+  "public_url": "https://www.codabench.org/competitions/18592/#/results-tab",
+  "data_url": "https://www.codabench.org/api/leaderboards/20763/?format=json",
+  "api_checked_utc": "2026-12-24T17:43:25.854Z",
+  "board_checked_utc": "2026-12-24T17:42:18.198Z",
+  "method": "Grouped placement with route feasibility checks",
+  "submission": 1169501,
+  "user": "guo2026",
+  "display_name": "guo",
+  "board_entries": 2,
+  "rank": 1,
+  "tied": false,
+  "capture": "Signed-out public page. The AGG column filter is applied to the PNG only. No row filter or changes to the data."
+}

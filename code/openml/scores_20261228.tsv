@@ -1,0 +1,17 @@
+utc	task	run	metric	value	status	rank	other_ties	n_graded_runs	source
+2026-12-28T01:24:53.886100+00:00	3672	10596291	predictive_accuracy	0.9324951171875	scored	1	0	560	https://www.openml.org/api/v1/json/evaluation/list/task/3672/function/predictive_accuracy
+2026-12-28T01:24:53.886100+00:00	4377	10596293	predictive_accuracy	0.9303955078125	scored	1	0	235	https://www.openml.org/api/v1/json/evaluation/list/task/4377/function/predictive_accuracy
+2026-12-28T01:24:53.886100+00:00	3711	10596292	predictive_accuracy	0.9076450388577625	scored	1	0	979	https://www.openml.org/api/v1/json/evaluation/list/task/3711/function/predictive_accuracy
+2026-12-28T01:24:53.886100+00:00	3708	10596294	predictive_accuracy	0.8939606741573034	scored	1	0	383	https://www.openml.org/api/v1/json/evaluation/list/task/3708/function/predictive_accuracy
+2026-12-28T01:24:53.886100+00:00	3588	10596295	predictive_accuracy	0.9896666666666667	scored	1	0	419	https://www.openml.org/api/v1/json/evaluation/list/task/3588/function/predictive_accuracy
+2026-12-28T01:24:53.886100+00:00	3843	10596296	predictive_accuracy	0.9973309608540926	scored	1	0	558	https://www.openml.org/api/v1/json/evaluation/list/task/3843/function/predictive_accuracy
+2026-12-28T01:24:53.886100+00:00	3858	10596297	predictive_accuracy	0.9965	scored	1	0	580	https://www.openml.org/api/v1/json/evaluation/list/task/3858/function/predictive_accuracy
+2026-12-28T01:24:53.886100+00:00	361111	10596298	predictive_accuracy	0.6565457413249212	scored	1	0	2	https://www.openml.org/api/v1/json/evaluation/list/task/361111/function/predictive_accuracy
+2026-12-28T01:24:53.886100+00:00	361110	10596299	predictive_accuracy	0.8921869314342153	scored	1	0	2	https://www.openml.org/api/v1/json/evaluation/list/task/361110/function/predictive_accuracy
+2026-12-28T01:24:53.886100+00:00	361114	10596300	predictive_accuracy	0.8056338028169014	scored	1	0	2	https://www.openml.org/api/v1/json/evaluation/list/task/361114/function/predictive_accuracy
+2026-12-28T01:24:53.886100+00:00	2313	10596301	mean_absolute_error	2.503872828829991	scored	1	0	3	https://www.openml.org/api/v1/json/evaluation/list/task/2313/function/mean_absolute_error
+2026-12-28T01:24:53.886100+00:00	2288	10596302	mean_absolute_error	1.621281094021269	scored	1	0	3	https://www.openml.org/api/v1/json/evaluation/list/task/2288/function/mean_absolute_error
+2026-12-28T01:24:53.886100+00:00	2292	10596303	mean_absolute_error	1.6941990740741055	scored	1	0	3	https://www.openml.org/api/v1/json/evaluation/list/task/2292/function/mean_absolute_error
+2026-12-28T01:24:53.886100+00:00	2311	10596304	mean_absolute_error	0.45625639619883007	scored	1	0	6	https://www.openml.org/api/v1/json/evaluation/list/task/2311/function/mean_absolute_error
+2026-12-28T01:24:53.886100+00:00	4872	10596305	mean_absolute_error	0.3754369226773801	scored	1	0	3	https://www.openml.org/api/v1/json/evaluation/list/task/4872/function/mean_absolute_error
+2026-12-28T01:24:53.886100+00:00	4999	10596306	mean_absolute_error	0.00991439290069436	scored	1	0	3	https://www.openml.org/api/v1/json/evaluation/list/task/4999/function/mean_absolute_error

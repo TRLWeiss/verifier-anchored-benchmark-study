@@ -1,0 +1,14 @@
+{
+  "binary": {
+    "url": "https://openml.org/data/v1/download/53341/kin8nm.arff",
+    "sha256": "975a0af3f1dabc71fab028a5e1e5949b3261b63006cce6ee183e242c10cbfedf"
+  },
+  "folds": {
+    "url": "https://openml.org/api_splits/get/3672/Task_3672_splits.arff",
+    "sha256": "329c169beb4348f82b7f334a0ceaa4456067c7eefff14adabc5c7649e7228ec8"
+  },
+  "best": {
+    "url": "https://openml.org/data/download/1790666/file1cb87168111d",
+    "sha256": "cca708f50d84cadc0354757841c6c3ac4e5cb88d8e204854452a9d40a0253adc"
+  }
+}

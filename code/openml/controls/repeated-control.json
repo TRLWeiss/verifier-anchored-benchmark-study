@@ -1,0 +1,111 @@
+[
+  {
+    "task": 3708,
+    "count": 22784,
+    "excluded": 2,
+    "comparisons": [
+      {
+        "run": 522401,
+        "n": 22782,
+        "raw_official_rival": 0.8924683988764045,
+        "filtered_rival": 0.8924589588271442,
+        "filtered_ours": 0.8939513651128084,
+        "better": true,
+        "net_correct": 34
+      }
+    ]
+  },
+  {
+    "task": 3588,
+    "count": 15000,
+    "excluded": 72,
+    "comparisons": [
+      {
+        "run": 579069,
+        "n": 14928,
+        "raw_official_rival": 0.9889333333333333,
+        "filtered_rival": 0.9888799571275455,
+        "filtered_ours": 0.9896168274383709,
+        "better": true,
+        "net_correct": 11
+      }
+    ]
+  },
+  {
+    "task": 3858,
+    "count": 2000,
+    "excluded": 10,
+    "comparisons": [
+      {
+        "run": 592389,
+        "n": 1990,
+        "raw_official_rival": 0.996,
+        "filtered_rival": 0.9959798994974874,
+        "filtered_ours": 0.9964824120603015,
+        "better": true,
+        "net_correct": 1
+      },
+      {
+        "run": 65652,
+        "n": 1990,
+        "raw_official_rival": 0.996,
+        "filtered_rival": 0.9959798994974874,
+        "filtered_ours": 0.9964824120603015,
+        "better": true,
+        "net_correct": 1
+      },
+      {
+        "run": 120576,
+        "n": 1990,
+        "raw_official_rival": 0.996,
+        "filtered_rival": 0.9959798994974874,
+        "filtered_ours": 0.9964824120603015,
+        "better": true,
+        "net_correct": 1
+      },
+      {
+        "run": 121100,
+        "n": 1990,
+        "raw_official_rival": 0.996,
+        "filtered_rival": 0.9959798994974874,
+        "filtered_ours": 0.9964824120603015,
+        "better": true,
+        "net_correct": 1
+      },
+      {
+        "run": 595304,
+        "n": 1990,
+        "raw_official_rival": 0.996,
+        "filtered_rival": 0.9959798994974874,
+        "filtered_ours": 0.9964824120603015,
+        "better": true,
+        "net_correct": 1
+      }
+    ]
+  },
+  {
+    "task": 2292,
+    "count": 15000,
+    "excluded": 72,
+    "comparisons": [
+      {
+        "run": 8942252,
+        "n": 14928,
+        "raw_official_rival": 9.072935999339784,
+        "filtered_rival": 9.081785392865205,
+        "filtered_ours": 1.7023704522448493,
+        "better": true,
+        "net_correct": null
+      },
+      {
+        "run": 8942310,
+        "n": 14928,
+        "raw_official_rival": 9.072935999339784,
+        "filtered_rival": 9.081785392865205,
+        "filtered_ours": 1.7023704522448493,
+        "better": true,
+        "net_correct": null
+      }
+    ]
+  }
+]

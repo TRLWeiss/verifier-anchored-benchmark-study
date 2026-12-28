@@ -1,0 +1,104 @@
+{
+  "p59-d4-n32-v1": {
+    "utc": "2026-12-26T18:20:10.872660+00:00",
+    "http": 201,
+    "fields": [
+      "submissionId",
+      "verification",
+      "newRecord",
+      "constructionOrigin",
+      "sourceAuthor",
+      "sourceUrl",
+      "change",
+      "previousScoreDisplay",
+      "previousScoreValue",
+      "recordedAt",
+      "nextAction"
+    ],
+    "payload": {
+      "submissionId": "c48a3b47-71d0-436f-a235-5b8f6ca778f9",
+      "verification": {
+        "valid": true,
+        "score": "144205426263641658981405015120651117490365344084426812684879047678294561440",
+        "displayScore": "0.01474189522",
+        "message": "答案有效，验证器已接受这份答案。",
+        "messageEn": "The answer is valid; the verifier accepted it."
+      },
+      "newRecord": true
+    }
+  },
+  "p59-d8-n24-v1": {
+    "utc": "2026-12-26T18:21:33.439045+00:00",
+    "http": 201,
+    "fields": [
+      "submissionId",
+      "verification",
+      "newRecord",
+      "constructionOrigin",
+      "sourceAuthor",
+      "sourceUrl",
+      "change",
+      "previousScoreDisplay",
+      "previousScoreValue",
+      "recordedAt",
+      "nextAction"
+    ],
+    "payload": {
+      "submissionId": "55e50d7f-5d39-4a88-b8a4-805a0d222576",
+      "verification": {
+        "valid": true,
+        "score": "24741431941768847924880844671847545730416346994150949521766944964362846773096892263688896158270103971323372343699338732451833980052427357517385894400",
+        "displayScore": "0.007151730991",
+        "message": "答案有效，验证器已接受这份答案。",
+        "messageEn": "The answer is valid; the verifier accepted it."
+      },
+      "newRecord": true,
+      "constructionOrigin": "independent",
+      "change": {
+        "previous": "0.007152057847",
+        "next": "0.007151730991",
+        "exactBetter": false,
+        "amount": "<0.01%"
+      },
+      "previousScoreDisplay": "0.007152057847",
+      "recordedAt": "2026-12-26T18:21:33.205Z"
+    }
+  },
+  "p59-d8-n32-v1": {
+    "utc": "2026-12-26T18:21:27.580132+00:00",
+    "http": 201,
+    "fields": [
+      "submissionId",
+      "verification",
+      "newRecord",
+      "constructionOrigin",
+      "sourceAuthor",
+      "sourceUrl",
+      "change",
+      "previousScoreDisplay",
+      "previousScoreValue",
+      "recordedAt",
+      "nextAction"
+    ],
+    "payload": {
+      "submissionId": "43dd5e9e-f036-43a2-9da1-ee174b106306",
+      "verification": {
+        "valid": true,
+        "score": "33859651800159602202928218846697673081364474723750534909633815051947908264189181938764209838025379090207740932151178961408397664429955658775950326144",
+        "displayScore": "0.006274819852",
+        "message": "答案有效，验证器已接受这份答案。",
+        "messageEn": "The answer is valid; the verifier accepted it."
+      },
+      "newRecord": true,
+      "constructionOrigin": "independent",
+      "change": {
+        "previous": "0.006276865033",
+        "next": "0.006274819852",
+        "exactBetter": false,
+        "amount": "0.03%"
+      },
+      "previousScoreDisplay": "0.006276865033",
+      "recordedAt": "2026-12-26T18:21:27.106Z"
+    }
+  }
+}

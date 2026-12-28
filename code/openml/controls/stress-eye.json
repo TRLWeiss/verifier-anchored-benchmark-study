@@ -1,0 +1,61 @@
+{
+  "task": "c361111",
+  "group": "assgNo",
+  "groups": 331,
+  "official_test_rows_with_group_in_train": 7606,
+  "n": 7608,
+  "official": {
+    "all": {
+      "accuracy": 0.6779705573080967,
+      "correct": 5158,
+      "N": 7608
+    },
+    "without_ids": {
+      "accuracy": 0.6565457413249212,
+      "correct": 4995,
+      "N": 7608
+    },
+    "gaze_only": {
+      "accuracy": 0.6018664563617245,
+      "correct": 4579,
+      "N": 7608
+    },
+    "decision_tree_gaze": {
+      "accuracy": 0.5399579390115667,
+      "correct": 4108,
+      "N": 7608
+    },
+    "only_ids": {
+      "accuracy": 0.5789957939011566,
+      "correct": 4405,
+      "N": 7608
+    }
+  },
+  "assignment_disjoint": {
+    "all": {
+      "accuracy": 0.5599369085173501,
+      "correct": 4260,
+      "N": 7608
+    },
+    "without_ids": {
+      "accuracy": 0.5667718191377498,
+      "correct": 4312,
+      "N": 7608
+    },
+    "gaze_only": {
+      "accuracy": 0.5402208201892744,
+      "correct": 4110,
+      "N": 7608
+    },
+    "decision_tree_gaze": {
+      "accuracy": 0.5164300736067298,
+      "correct": 3929,
+      "N": 7608
+    },
+    "only_ids": {
+      "accuracy": 0.5014458464773922,
+      "correct": 3815,
+      "N": 7608
+    }
+  }
+}

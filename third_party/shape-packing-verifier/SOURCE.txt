@@ -1,0 +1,4 @@
+Upstream: https://github.com/targed/shape-packing/tree/847b447baa63a442d9d24d5b909d70f9d343f47d
+License: GPL-3.0, see LICENSE.
+Unchanged source: scripts/verify_exact.py and src/shape_packing/{catalog.py, geometry.py, packing_config.py, shape_catalog.json, family_properties.json, solution_tools.py}.
+An empty package initializer is included for the isolated local checks.

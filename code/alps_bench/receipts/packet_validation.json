@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-24T17:03:55.130011+00:00",
+  "source": "https://www.codabench.org/competitions/18592/",
+  "starting_kit_sha256": "83b730666f3c0981676e3d32dd776506aaa91925062d9839b3d9ede5aecaa292",
+  "validator_sha256": "23252f92ac22dc840513ef1f32f6eaa9602670c811cd4cb3cc62df5340104454",
+  "constraint_sha256": "31b4f9d8be5e7d92d677691a764eac846bcaf60dc29a49c9e73fc9158611934a",
+  "submission_sha256": "d11738678b786eae58ed13d957d0e11672f7a252a45f7d09733ac89248bd7a76",
+  "predictions_sha256": "6ef93d6acb79efc3fb05b4418e33a6e3a880f305f03fdf20026c4656a6ad7dae",
+  "kit_source_data_identical": true,
+  "layout_count": 100,
+  "rectangles": 1748,
+  "python_version": "3.14.3",
+  "exit_code": 0,
+  "stdout": "OK: 100 layouts, all test ids covered.\n",
+  "stderr": "",
+  "warnings": 0
+}
