@@ -2,7 +2,9 @@
 
 **罗雨果（Yuguo Luo）　沈阳（Yang Shen，清华大学）**
 
-本研究把候选方案的生成和结果核验分开。我们在四个平台上检查同一个问题：当程序给出更好的分数时，第三方能否从公开记录、预测或提交坐标重建这项改进？
+[研究手稿 PDF](manuscript/受验证器锚定的跨任务AI辅助算法实证研究.pdf) · [可编辑 Word 稿](manuscript/受验证器锚定的跨任务AI辅助算法实证研究.docx) · [在线阅读全文](manuscript/MANUSCRIPT.md) · [核查记录](audit.md)
+
+当程序给出更好的分数时，第三方能否从公开记录、预测或提交坐标重建这项改进？我们把候选方案的生成与核验分开，在四个平台上逐一检验。手稿引用的[固定代码版本](https://github.com/TRLWeiss/verifier-anchored-benchmark-study/tree/c3073b7709de263ca06e883cd4a9a9c3cddacd41)保留了实验程序、原始回执和复核用数据。
 
 ## 主要结果
 

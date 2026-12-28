@@ -1,0 +1,5 @@
+task 3711 predictions 16599 changed truth or labels 0 max numeric deviation 0.0
+MLP products observed: 1454949
+Flagged products rechecked: 1274175
+Warnings: {'divide by zero encountered in matmul': 1274175, 'overflow encountered in matmul': 1274175, 'invalid value encountered in matmul': 1274175}
+Largest absolute difference from einsum: 4.263256414560601e-14

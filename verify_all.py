@@ -56,6 +56,9 @@ def openml():
     tasks = table(folder / 'records.tsv')
     scores = {s['task']: s for s in table(folder / 'scores_20261228.tsv')}
     replay = {s['task']: s for s in table(folder / 'controls/retraining.tsv')}
+    latest_rows = table(folder / 'controls/replay_20261228.tsv')
+    latest = {s['task']: s for s in latest_rows}
+    assert len(latest) == len(latest_rows) == 16
     details = {str(s['task']): s for s in read(folder / 'controls/om-independent.json')}
     assert len(tasks) == len(prior) == len(scores) == len(replay) == len(details) == 16
     assert len({t['task'] for t in tasks}) == len({t['run'] for t in tasks}) == 16
@@ -77,6 +80,10 @@ def openml():
         assert row['rank'] == score['rank'] == '1' and row['tied_other'] == score['other_ties'] == '0'
         assert int(record['predictions']) == int(row['n']) == audit['predictions']
         assert record['truth_or_label_mismatches'] == '0' and float(record['max_numeric_deviation']) == 0
+        current = latest[task]
+        assert current['run'] == row['run'] and current['n_predictions'] == row['n']
+        assert current['prediction_sha256'] == record['prediction_sha256']
+        assert current['changed_truth_or_labels'] == '0' and Decimal(current['max_abs_numeric_deviation']) == 0
         assert abs(ours - Decimal(row['local'])) < Decimal('1e-10')
         assert audit['all_labels_checked'] and audit['all_fold_partitions_disjoint']
         rows += int(row['n'])
@@ -89,7 +96,7 @@ def openml():
     assert sum(changes['fold_gain']) == changes['corrected'] - changes['new_errors'] == 321
     assert len(changes['fold_gain']) == 10 and min(changes['fold_gain']) > 0
     assert read(folder / 'controls/design.json')['code_sha256'] == digest(folder / 'method/learned_arm.py')
-    print(f'OpenML: 16 unique best scores vs {historical} earlier runs. Archived replay: {rows} rows.', flush=True)
+    print(f'OpenML: 16 unique best scores vs {historical} earlier runs. Both replays: {rows} rows each.', flush=True)
 
 
 def minmax():
@@ -135,6 +142,16 @@ def shape(full):
         if 'AI agent swarm' in row['原来源']:
             featured.append(key)
     assert len(featured) == 8
+    by_source = defaultdict(list)
+    for key, entry in areas.items():
+        by_source[entry['source_category']].append(float(entry['public_improvement_pct']))
+        assert (key in featured) == (entry['source_category'] == 'other attribution')
+    assert {k: len(v) for k, v in by_source.items()} == {
+        'grid.py': 167, 'grid/rep-tile': 18, 'no source note': 24, 'other attribution': 8}
+    assert round(statistics.median(v for group in by_source.values() for v in group), 2) == 10.0
+    assert round(statistics.median(by_source['grid.py']), 2) == 11.72
+    assert round(statistics.median(by_source['other attribution']), 2) == 2.89
+    assert sum(float(a['excess_over_lower_bound_pct']) < 1 for a in areas.values()) == 7
     print('Shape Packing: 217 score/receipt/input matches. Reconstructing',
           'all cases.' if full else 'the 8 featured cases.', flush=True)
     run('shape_packing/method/reproduce.py', *([] if full else featured))
