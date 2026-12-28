@@ -1,3 +1,13 @@
+# Verifier-Anchored AI-Assisted Algorithm Discovery Across Public Benchmarks
+
+**Yuguo Luo** and **Yang Shen** (Tsinghua University)
+
+[English research summary](manuscript/ENGLISH.md) · [中文手稿](manuscript/MANUSCRIPT.md) · [PDF with English abstract](manuscript/受验证器锚定的跨任务AI辅助算法实证研究.pdf) · [Reproduce the results](REPRODUCIBILITY.md)
+
+How much better is a first-place result? On two digit recognition tasks, our models each classified one more example correctly than the previous best public run. On a [simulated robotic arm task](https://www.openml.org/t/3672), the gain was 321 out of 8,192 examples. Accuracy rose from **89.33% to 93.25%**.
+
+We examine which improvements readers can verify across **OpenML, MinMax Arena, Shape Packing and ALPS-Bench**. The repository includes algorithms, links to public predictions, exact point sets, packing coordinates and scoring records. The [English summary](manuscript/ENGLISH.md) explains how the ranks were calculated, which results can be reproduced and where hidden test data limit verification. We checked the records on 28 December 2026.
+
 # 受验证器锚定的跨任务人工智能辅助算法实证研究
 
 **罗雨果（Yuguo Luo）　沈阳（Yang Shen，清华大学）**
@@ -29,7 +39,3 @@ python3 -B verify_all.py --all-shapes
 第一条命令复算存档排名、比较 MinMax 精确分数和服务端整数、核对 217 份拼装回执并重新生成 8 份代表解，同时检查 ALPS 的公开数据。第二条把几何重算扩大到全部 217 题。OpenML 重新训练和 MinMax 从随机初值重搜有单独入口。
 
 [复现指南](REPRODUCIBILITY.md) · [署名与账号](AUTHORS.md) · [AI 参与](AI_DISCLOSURE.md) · [第三方材料](THIRD_PARTY_NOTICES.md)
-
-## Code and evidence
-
-This repository documents four selected case studies. We separate proposal generation from checks on official scores, exact point sets, geometric feasibility and held-out layouts. OpenML ranks are computed from public scores. The two optimization platforms report instance records. Codabench lists two public test entries. See the [reproduction guide](REPRODUCIBILITY.md) for what each check establishes.

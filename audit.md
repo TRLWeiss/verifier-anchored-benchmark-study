@@ -37,3 +37,13 @@
 4. Word 和 PDF 都有 5 页，逐页渲染一致。两者有相同的 86 个不同链接目标。固定版本内的 26 个文件或目录经 Git 对象树核对，58 个网络地址返回 HTTP 200。另两个 DOI 均跳转到相应出版商页面，页面对自动访问返回 HTTP 403，元数据核对如上。
 
 [复现指南](REPRODUCIBILITY.md)区分离线核验、在线取数、重新训练、从种子搜索及文档生成。公开榜单可能在核查日期后发生变化。
+
+## 4. 英文说明核对
+
+2026 年 12 月 28 日补充了[英文研究说明](manuscript/ENGLISH.md)。英文题名、作者顺序和统计口径与原手稿相同。英文说明沿用原始核查日期，所有排名均指当次记录。新说明没有改变实验代码、数据、中文手稿、Word 或 PDF。
+
+- 机械臂任务的两组正确预测数分别为 7,318 和 7,639，分母同为 8,192。差值与逐例统计的 535 减 214 相同。两项数字识别结果分别按各自的测试样本总数核对。
+- 对照逐项记录核对 16 个 OpenML 任务、三个点集、217 个布局及 ALPS-Bench 的两条公开测试成绩。英文说明将测试榜与 100 对公开验证分数分开。
+- 英文说明沿用原手稿的外部来源。文中链接分别指向公开任务、提交记录、原图、复现程序和评分依据。英文说明采用原图，并在图下解释两种布局及虚线边界。
+
+The [English research summary](manuscript/ENGLISH.md) uses the same evidence snapshot and author order as the Chinese manuscript. The manuscript, experimental code and benchmark data are unchanged. The [reproduction guide](REPRODUCIBILITY.md) explains which checks require network access.
